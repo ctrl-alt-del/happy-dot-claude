@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ period.label }} · 并购与IPO观察</title>
+<style>{{ styles_css | safe }}</style>
+</head>
+<body>
+{% if draft %}<div class="draft-banner">草稿 · 数值与摘要尚未编辑复核，请勿直接分享</div>{% endif %}
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand"><strong>并购与IPO观察</strong><span>M&A & IPO Watch</span></div>
+    <nav class="nav">
+      <a href="#summary">概览</a>
+      <a href="#stats">数据</a>
+      <a href="#market">观察</a>
+      <a href="#ma">并购</a>
+      <a href="#ipo">IPO</a>
+      <a href="#other">其他退出</a>
+      <a href="#talent">人才</a>
+      <a href="#watch">关注</a>
+    </nav>
+    <div class="controls">
+      <input id="search" class="search" type="search" placeholder="搜索公司、行业、地区…" aria-label="搜索">
+      <button id="theme-toggle" class="icon-btn" type="button">深色</button>
+      <button id="print-btn" class="icon-btn" type="button">打印</button>
+      {% if share_images %}
+      <button class="icon-btn primary" type="button" data-open-share>分享图</button>
+      {% endif %}
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="cover" id="top">
+    <div class="eyebrow">M&amp;A &amp; IPO WATCH · 本期精选</div>
+    <h1>{{ period.label }}</h1>
+    <p class="lede">
+      全球并购、IPO 与其他退出方式的中文简报。重点关注湾区与中国，覆盖科技与成长型企业。
+      本期共收录 {{ coverage.after_filter }} 笔交易，其中 {{ coverage.main_cards }} 笔重点交易、{{ coverage.ledger_items }} 笔列入交易清单。
+    </p>
+    <div class="cover-meta">
+      <span class="pill accent">湾区 / 中国重点</span>
+      <span class="pill">生成于 {{ generated_at_display }}</span>
+      <span class="pill">来源 {{ coverage.sources_ok }}/{{ coverage.sources_scanned }} 个可用</span>
+      <span class="pill">仅统计已披露金额</span>
+    </div>
+    <div class="kpis">
+      {% for kpi in kpis %}
+      <div class="kpi">
+        <div class="num">{{ kpi.value }}</div>
+        <div class="label">{{ kpi.label }}</div>
+        {% if kpi.sub %}<div class="delta">{{ kpi.sub }}</div>{% endif %}
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+
+  <div class="filter-bar" aria-label="筛选与排序">
+    <label>地区
+      <select id="filter-region" data-key="region">
+        <option value="">全部</option>
+        <option value="bay_area">湾区</option>
+        <option value="china">中国</option>
+        <option value="cross_border">跨境</option>
+        <option value="us_other">美国 · 其他</option>
+        <option value="europe">欧洲</option>
+        <option value="other">其他</option>
+      </select>
+    </label>
+    <label>行业
+      <select id="filter-sector" data-key="sector">
+        <option value="">全部</option>
+        <option value="AI/ML">AI/ML</option>
+        <option value="SaaS/Enterprise">SaaS/企业服务</option>
+        <option value="Fintech">金融科技</option>
+        <option value="Healthcare">医疗健康/生物科技</option>
+        <option value="Consumer/E-commerce">消费/电商</option>
+        <option value="Semiconductors/Hardware">半导体/硬件</option>
+        <option value="Cybersecurity">网络安全</option>
+        <option value="Climate/Energy">气候/能源</option>
+        <option value="Mobility/Transport">出行/交通</option>
+        <option value="Media/Gaming">媒体/游戏</option>
+        <option value="Robotics/Space">机器人/航天</option>
+        <option value="Other">其他</option>
+      </select>
+    </label>
+    <label>板块
+      <select id="filter-section" data-key="section">
+        <option value="">全部</option>
+        <option value="ma">并购</option>
+        <option value="ipo">IPO</option>
+        <option value="other">其他退出</option>
+      </select>
+    </label>
+    <label>状态
+      <select id="filter-status" data-key="status">
+        <option value="">全部</option>
+        <option value="announced">已宣布</option>
+        <option value="completed">已完成</option>
+        <option value="filed">已申报</option>
+        <option value="priced">已定价</option>
+        <option value="debuted">已上市</option>
+        <option value="pending-regulatory">待监管</option>
+        <option value="reported">据报</option>
+        <option value="rumored">传闻</option>
+        <option value="withdrawn">已撤回</option>
+        <option value="terminated">已终止</option>
+      </select>
+    </label>
+    <label>金额
+      <select id="filter-materiality" data-key="materiality">
+        <option value="">全部</option>
+        <option value="mega">十亿美元级</option>
+        <option value="major">重大交易</option>
+        <option value="mid">中型交易</option>
+        <option value="small">未披露/小额</option>
+      </select>
+    </label>
+    <label>解读
+      <select id="filter-signal" data-key="signal">
+        <option value="">全部</option>
+        <option value="行业整合">行业整合</option>
+        <option value="跨界扩张">跨界扩张</option>
+        <option value="AI 能力补强">AI 能力补强</option>
+        <option value="人才争夺">人才争夺</option>
+        <option value="估值信号">估值信号</option>
+        <option value="监管风险">监管风险</option>
+        <option value="困境出售">困境出售</option>
+        <option value="市场进入">市场进入</option>
+        <option value="纵向整合">纵向整合</option>
+        <option value="资本回收">资本回收</option>
+      </select>
+    </label>
+    <label>排序
+      <select id="sort">
+        <option value="value" selected>按金额</option>
+        <option value="score">综合排序</option>
+        <option value="date">按日期</option>
+      </select>
+    </label>
+  </div>
+
+  {% if deal_of_period %}
+  <section class="hero" id="deal-of-period">
+    <div class="hero-media">
+      {% if deal_of_period.cover_uri %}
+      <img src="{{ deal_of_period.cover_uri }}" alt="{{ deal_of_period.company }} 相关图片">
+      {% else %}
+      <div class="fallback"><span class="mono">{{ deal_of_period.logo_fallback }}</span></div>
+      {% endif %}
+    </div>
+    <div class="hero-body">
+      <div class="eyebrow">本期焦点交易</div>
+      <h3><a href="#{{ deal_of_period.anchor }}">{{ deal_of_period.title_display }}</a></h3>
+      <p>{{ deal_of_period.summary_display }}</p>
+      <div class="hero-facts">
+        <div class="fact"><span>交易金额</span><strong>{{ deal_of_period.value_display }}</strong></div>
+        <div class="fact"><span>地区</span><strong>{{ deal_of_period.region_label }}</strong></div>
+        <div class="fact"><span>类型</span><strong>{{ deal_of_period.subtype }}</strong></div>
+      </div>
+    </div>
+  </section>
+  {% endif %}
+
+  <section id="summary">
+    <div class="section-head">
+      <div><div class="eyebrow">Executive summary</div><h2>执行摘要</h2></div>
+      <div class="sub">给 VC、创始人与 HR 的 5 条要点</div>
+    </div>
+    <div class="summary">
+      {% if exec_summary_zh %}
+      <ul>{% for bullet in exec_summary_zh %}<li>{{ bullet }}</li>{% endfor %}</ul>
+      {% else %}
+      <div class="empty-state">摘要待补充：运行 enrich 步骤，填写执行摘要与分节分析。</div>
+      {% endif %}
+    </div>
+  </section>
+
+  <section id="leaderboard">
+    <div class="section-head">
+      <div><div class="eyebrow">Top deals</div><h2>本期十强交易</h2></div>
+      <div class="sub">按已披露金额从高到低；未披露金额单独列在下方</div>
+    </div>
+    <div class="leaderboard">
+      <table>
+        <thead><tr><th>#</th><th>公司 / 交易</th><th>类型</th><th>金额</th><th>地区</th><th>日期</th></tr></thead>
+        <tbody>
+        {% for row in leaderboard %}
+          <tr>
+            <td class="rank">{{ loop.index }}</td>
+            <td>
+              <a class="company-cell" href="#{{ row.anchor }}">
+                {% if row.logo_uri %}<img class="mini-logo" src="{{ row.logo_uri }}" alt="">{% else %}<span class="mini-logo" style="background:{{ row.logo_color }}">{{ row.logo_fallback }}</span>{% endif %}
+                <span class="company-text"><span class="company-name">{{ row.company }}</span><span class="company-sub">{{ row.deal_label }}</span></span>
+              </a>
+            </td>
+            <td>{{ row.subtype }}</td>
+            <td><strong>{{ row.value_display }}</strong></td>
+            <td>{{ row.region_label }}</td>
+            <td>{{ row.date_display }}</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% if leaderboard_undisclosed %}
+    <div class="leaderboard undisclosed-board">
+      <div class="undisclosed-head">未披露金额（按综合排序）</div>
+      <table>
+        <thead><tr><th>#</th><th>公司 / 交易</th><th>类型</th><th>地区</th><th>日期</th></tr></thead>
+        <tbody>
+        {% for row in leaderboard_undisclosed %}
+          <tr>
+            <td class="rank">{{ loop.index }}</td>
+            <td>
+              <a class="company-cell" href="#{{ row.anchor }}">
+                {% if row.logo_uri %}<img class="mini-logo" src="{{ row.logo_uri }}" alt="">{% else %}<span class="mini-logo" style="background:{{ row.logo_color }}">{{ row.logo_fallback }}</span>{% endif %}
+                <span class="company-text"><span class="company-name">{{ row.company }}</span><span class="company-sub">{{ row.deal_label }}</span></span>
+              </a>
+            </td>
+            <td>{{ row.subtype }}</td>
+            <td>{{ row.region_label }}</td>
+            <td>{{ row.date_display }}</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% endif %}
+  </section>
+
+  <section id="stats">
+    <div class="section-head">
+      <div><div class="eyebrow">Statistics</div><h2>本期数据</h2></div>
+      <div class="sub">仅统计已披露金额；IPO 申报与定价分开计算</div>
+    </div>
+    <div class="stats-grid">
+      <div class="stat-card">
+        <h3>核心指标</h3>
+        <div class="stat-row"><span>交易总数</span><strong>{{ stats.core.total_deals }}</strong></div>
+        <div class="stat-row"><span>披露交易额</span><strong>{{ stats.core.disclosed_value_display }}</strong></div>
+        <div class="stat-row"><span>中位交易额</span><strong>{{ stats.core.median_display }}</strong></div>
+        <div class="stat-row"><span>披露金额占比</span><strong>{{ stats.core.disclosed_share_display }}</strong></div>
+        <div class="stat-row"><span>最大交易</span><strong>{{ stats.core.largest_display }}</strong></div>
+        <div class="data-quality">来源：{{ stats.data_quality.sources_ok }} 可用 / {{ stats.data_quality.sources_failed }} 失败 · 已披露金额 {{ stats.data_quality.items_with_disclosed_value }}/{{ stats.data_quality.items_with_source }} 笔</div>
+      </div>
+      <div class="stat-card">
+        <h3>交易规模分布</h3>
+        {% for bucket in stats_view.buckets %}
+        <div class="stat-row"><span>{{ bucket.label }}</span><strong>{{ bucket.count }}</strong></div>
+        <div class="bar"><span style="width: {{ bucket.pct }}%"></span></div>
+        {% endfor %}
+        <div class="stat-row" style="margin-top:10px"><span>买方类型：战略 / PE / SPAC / 其他</span><strong>{{ stats.buyers.strategic }} / {{ stats.buyers.pe }} / {{ stats.buyers.spac }} / {{ stats.buyers.other }}</strong></div>
+      </div>
+      <div class="stat-card">
+        <h3>地区与行业</h3>
+        {% for row in stats_view.regions %}
+        <div class="stat-row"><span>{{ row.label }}</span><strong>{{ row.count }}</strong></div>
+        <div class="bar"><span style="width: {{ row.pct }}%"></span></div>
+        {% endfor %}
+        {% if stats_view.other_region_count %}
+        <div class="stat-row muted"><span>其他地区</span><strong>{{ stats_view.other_region_count }}</strong></div>
+        {% endif %}
+        <div class="stat-row" style="margin-top:10px"><span>热门行业</span><strong>{{ stats_view.top_sectors }}{% if stats_view.other_sector_count %} · 其他 {{ stats_view.other_sector_count }}{% endif %}</strong></div>
+      </div>
+    </div>
+
+    <div class="stats-grid" style="margin-top:14px">
+      <div class="stat-card">
+        <h3>并购 M&A</h3>
+        <div class="stat-row"><span>交易数</span><strong>{{ stats.sections.ma.count }}</strong></div>
+        <div class="stat-row"><span>披露金额</span><strong>{{ stats_view.ma_value }}</strong></div>
+        <div class="stat-row"><span>战略 / 财务买方</span><strong>{{ stats.sections.ma.strategic }} / {{ stats.sections.ma.financial }}</strong></div>
+        <div class="stat-row"><span>跨境交易</span><strong>{{ stats.sections.ma.cross_border }}</strong></div>
+        <div class="stat-row"><span>十亿美元级</span><strong>{{ stats.sections.ma.mega_deals }}</strong></div>
+      </div>
+      <div class="stat-card">
+        <h3>IPO 窗口</h3>
+        <div class="stat-row"><span>申报 / 定价 / 上市 / 撤回</span><strong>{{ stats.sections.ipo.filed }} / {{ stats.sections.ipo.priced }} / {{ stats.sections.ipo.debuted }} / {{ stats.sections.ipo.withdrawn }}</strong></div>
+        <div class="stat-row"><span>募资总额</span><strong>{{ stats_view.ipo_proceeds }}</strong></div>
+        <div class="stat-row"><span>中位募资额</span><strong>{{ stats_view.ipo_median }}</strong></div>
+        <div class="stat-row"><span>首日涨幅中位数</span><strong>{{ stats_view.ipo_pop }}</strong></div>
+        <div class="stat-row"><span>交易所</span><strong>{{ stats_view.ipo_exchanges }}</strong></div>
+        {% if stats_view.ipo_exchange_undisclosed %}<div class="stat-row muted"><span>交易所未披露</span><strong>{{ stats_view.ipo_exchange_undisclosed }}</strong></div>{% endif %}
+      </div>
+      <div class="stat-card">
+        <h3>其他退出</h3>
+        {% for row in stats_view.other_rows %}
+        <div class="stat-row"><span>{{ row.label }}</span><strong>{{ row.count }}</strong></div>
+        {% endfor %}
+      </div>
+    </div>
+
+    <div class="biggest">
+      {% for big in stats_view.biggest %}
+      <div class="big"><span>{{ big.label }}</span><strong>{{ big.value }}</strong><div class="small muted">{{ big.detail }}</div></div>
+      {% endfor %}
+    </div>
+    {% if not comparison %}
+    <div class="note" style="margin-top:14px">无环比数据：本期为单期统计，未抓取上一周期数据，因此不展示“环比上升/下降”结论。</div>
+    {% endif %}
+  </section>
+
+  <section id="market">
+    <div class="section-head">
+      <div><div class="eyebrow">Market watch · 分析</div><h2>市场观察</h2></div>
+      <div class="sub">每条观察都应有数字或公司作为证据</div>
+    </div>
+    {% if market_watch_zh %}
+    <div class="market-grid">
+      {% for signal in market_watch_zh %}
+      <div class="signal-card">
+        <div class="theme">{{ signal.theme }}</div>
+        <div class="evidence">{{ signal.evidence_zh }}</div>
+        {% if signal.implication_zh %}<div class="implication">{{ signal.implication_zh }}</div>{% endif %}
+        {% if signal.source_urls %}<div class="src"><a href="{{ signal.source_urls[0] }}" target="_blank" rel="noopener noreferrer">来源</a></div>{% endif %}
+      </div>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="empty-state">市场观察待补充：运行 enrich 步骤，填写 3–5 条有证据支撑的观察。</div>
+    {% endif %}
+    <div class="trend-columns">
+      <div class="trend-box">
+        <h3>热门行业</h3>
+        {% for row in trending_sectors %}
+        <div class="trend-item"><span>{{ row.sector }} · {{ row.count }} 笔</span><span class="takeaway">{{ row.value_display }}</span></div>
+        {% endfor %}
+        {% if stats_view.other_sector_count %}<div class="trend-item muted"><span>其他 · {{ stats_view.other_sector_count }} 笔</span><span class="takeaway">—</span></div>{% endif %}
+        {% if not trending_sectors %}<div class="muted small">暂无数据</div>{% endif %}
+      </div>
+      <div class="trend-box">
+        <h3>活跃买家</h3>
+        {% for row in active_buyers %}
+        <div class="trend-item"><span>{{ row.name }}</span><span class="takeaway">{{ row.deals }} 笔</span></div>
+        {% endfor %}
+        {% if not active_buyers %}<div class="muted small">本期无重复买家</div>{% endif %}
+      </div>
+      <div class="trend-box">
+        <h3>热度榜 <span class="muted small">社区热度</span></h3>
+        {% for row in heat_ranking %}
+        <div class="trend-item"><span>{{ row.company }}</span><span class="takeaway">HN {{ row.hn_points }} · {{ row.source_count }} 源</span></div>
+        {% endfor %}
+        {% if not heat_ranking %}<div class="muted small">暂无热度数据</div>{% endif %}
+      </div>
+    </div>
+  </section>
+
+  {% for section in sections %}
+  <section id="{{ section.id }}" class="section-block">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">{{ section.label_en }}</div>
+        <h2>{{ section.label }}</h2>
+      </div>
+      <div class="count">{{ section.count }} 笔 · 披露金额 {{ section.disclosed_value_display }} <span>· 当前显示 <strong class="visible-count">{{ section["items"]|length }}</strong> 笔</span></div>
+    </div>
+    {% if section.analysis_zh or section.thesis_zh %}
+    <div class="section-thesis">
+      <div class="eyebrow">本期判断</div>
+      {% if section.thesis_zh %}<h3>{{ section.thesis_zh }}</h3>{% endif %}
+      {% if section.analysis_zh %}
+      <ul class="key-takes">
+        {% for bullet in section.analysis_zh %}<li><span class="take-label">{{ bullet.kind_label }}</span>{{ bullet.text }}</li>{% endfor %}
+      </ul>
+      {% endif %}
+      {% if section.implications_zh.vc or section.implications_zh.founders or section.implications_zh.hr %}
+      <div class="implications">
+        <div class="implication"><div class="who">对 VC</div><ul>{% for x in section.implications_zh.vc %}<li>{{ x }}</li>{% endfor %}</ul></div>
+        <div class="implication"><div class="who">对创始人</div><ul>{% for x in section.implications_zh.founders %}<li>{{ x }}</li>{% endfor %}</ul></div>
+        <div class="implication"><div class="who">对 HR</div><ul>{% for x in section.implications_zh.hr %}<li>{{ x }}</li>{% endfor %}</ul></div>
+      </div>
+      {% endif %}
+    </div>
+    {% endif %}
+    <div class="deal-grid">
+      {% for item in section["items"] %}
+      <article class="deal-card" id="{{ item.anchor }}"
+        data-section="{{ section.id }}"
+        data-region="{{ item.region }}"
+        data-sector="{{ item.sector }}"
+        data-status="{{ item.status }}"
+        data-materiality="{{ item.labels.materiality_key }}"
+        data-signal="{{ item.labels.signal_tags|join(' ') }}"
+        data-value="{{ item.value_usd or 0 }}"
+        data-date="{{ item.date_display }}"
+        data-score="{{ item.score }}"
+        data-search="{{ item.search_text }}">
+        <div class="card-media {% if not item.cover_uri %}no-cover{% endif %}">
+          {% if item.cover_uri %}
+          <img src="{{ item.cover_uri }}" alt="{{ item.company }} 相关图片" loading="lazy">
+          {% else %}
+          <div class="fallback"><span class="mono">{{ item.logo_fallback }}</span></div>
+          {% endif %}
+          {% if item.cover_credit %}<span class="credit">图片：{{ item.cover_credit }}</span>{% endif %}
+          <div class="logo-badge" style="background:{{ item.logo_color }}">
+            {% if item.logo_uri %}<img src="{{ item.logo_uri }}" alt="{{ item.company }} logo">{% else %}{{ item.logo_fallback }}{% endif %}
+          </div>
+        </div>
+        <div class="card-body">
+          <div class="chips">
+            <span class="chip subtype">{{ item.labels.subtype }}</span>
+            <span class="chip status">{{ item.labels.status }}</span>
+            <span class="chip materiality">{{ item.labels.materiality }}</span>
+            <span class="chip">{{ item.labels.region_display }}</span>
+            <span class="chip">{{ item.labels.sector }}</span>
+            {% for tag in item.labels.signal_tags %}<span class="chip signal">解读 · {{ tag }}</span>{% endfor %}
+            {% if item.labels.people_signal %}<span class="chip people">人才 · {{ item.labels.people_signal }}</span>{% endif %}
+          </div>
+          <h3 class="card-title"><a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.title_display }}</a></h3>
+          {% if item.deal_label_zh %}<div class="card-sub">{{ item.deal_label_zh }}</div>{% elif item.original_title %}<div class="card-sub">{{ item.original_title }}</div>{% endif %}
+          <p class="card-summary {% if not item.summary_display %}empty{% endif %}">{{ item.summary_display or '摘要待补充。' }}</p>
+          <div class="card-facts">
+            <div class="fact"><span>金额</span><strong>{{ item.value_display }}</strong></div>
+            <div class="fact"><span>日期</span><strong>{{ item.date_display }}</strong></div>
+            <div class="fact"><span>买方 / 投资方</span><strong>{{ item.acquirer or '—' }}</strong></div>
+            <div class="fact"><span>地区</span><strong>{{ item.location or item.labels.region_display }}</strong></div>
+          </div>
+          {% if item.highlights_zh %}
+          <div class="why-block">
+            <div class="why-label">为什么重要</div>
+            <ul class="highlights">{% for h in item.highlights_zh %}<li>{{ h }}</li>{% endfor %}</ul>
+          </div>
+          {% endif %}
+          {% if item.people_signal and item.people_signal.text %}
+          <div class="note small">人才信号：{{ item.people_signal.text }}</div>
+          {% endif %}
+          <div class="card-footer">
+            <div class="sources">
+              {% for s in item.source_links[:2] %}<a href="{{ s.url }}" target="_blank" rel="noopener noreferrer">{{ s.name }}</a>{% endfor %}
+              {% if item.hn and item.hn.points %}<span class="hn-badge">HN {{ item.hn.points }} 分</span>{% endif %}
+            </div>
+            <span>{{ item.labels.heat|join(' · ') }}</span>
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    <div class="empty-state" style="display:none">没有符合当前筛选条件的交易。</div>
+    {% if section.ledger %}
+    <details class="ledger">
+      <summary>全部交易清单（{{ section.ledger|length }} 笔）</summary>
+      <table>
+        <thead><tr><th>公司</th><th>交易</th><th>金额</th><th>地区</th><th>行业</th><th>日期</th><th>来源</th></tr></thead>
+        <tbody>
+        {% for row in section.ledger %}
+          {% if row.separator %}
+          <tr class="ledger-sep"><td colspan="7">{{ row.label }}</td></tr>
+          {% else %}
+          <tr {% if loop.index > 20 %}class="hidden-row" hidden{% endif %}>
+            <td><span class="company-cell"><span class="mini-logo" style="background:{{ row.logo_color }}">{{ row.logo_fallback }}</span>{{ row.company }}</span></td>
+            <td>{{ row.deal_label or row.deal }}</td>
+            <td>{{ row.value_text }}</td>
+            <td>{{ row.region_label }}</td>
+            <td>{{ row.sector }}</td>
+            <td>{{ row.date }}</td>
+            <td><a href="{{ row.source_url }}" target="_blank" rel="noopener noreferrer">原文</a></td>
+          </tr>
+          {% endif %}
+        {% endfor %}
+        </tbody>
+      </table>
+      {% if section.ledger|length > 20 %}<div class="ledger-more"><button class="icon-btn" type="button" data-open="0">显示全部</button></div>{% endif %}
+    </details>
+    {% endif %}
+  </section>
+  {% endfor %}
+
+  <section id="talent">
+    <div class="section-head">
+      <div><div class="eyebrow">Talent & org · HR edition</div><h2>人才与组织动态 <span class="hr-tag">HR 版</span></h2></div>
+      <div class="sub">面向资深 HRBP、新任 HRD 与 VC 投后团队：事实、推断、组织思考与行动建议</div>
+    </div>
+    {% if hr_report and hr_report.signals %}
+    <div class="hr-report">
+      <div class="hr-kpis">
+        {% for key, label in [('hiring','招聘'), ('layoff','裁员'), ('retention','保留'), ('leadership','领导层'), ('equity','股权流动性')] %}
+        <div class="hr-kpi"><span>{{ label }}</span><strong>{{ hr_report.pulse[key] if hr_report.pulse else 0 }}</strong></div>
+        {% endfor %}
+      </div>
+
+      {% if hr_report.judgment_zh %}
+      <div class="hr-judgment">
+        <div class="eyebrow">本期 HR 判断</div>
+        <ul>{% for x in hr_report.judgment_zh %}<li>{{ x }}</li>{% endfor %}</ul>
+      </div>
+      {% endif %}
+
+      <div class="hr-signals">
+        {% for s in hr_report.signals %}
+        <div class="hr-signal">
+          <div class="hr-signal-head">
+            <span class="chip people">{{ s.signal_label }}</span>
+            <strong>{{ s.company }}</strong>
+            <span class="confidence">置信度 {{ s.confidence_label }}</span>
+          </div>
+          <div class="hr-layer"><span>事实</span>{{ s.fact_zh }}</div>
+          {% if s.inference_zh %}<div class="hr-layer"><span>推断</span>{{ s.inference_zh }}</div>{% endif %}
+          {% if s.org_thinking_zh %}<div class="hr-layer"><span>组织思考</span>{{ s.org_thinking_zh }}</div>{% endif %}
+          {% if s.action_zh %}<div class="hr-layer action"><span>建议</span>{{ s.action_zh }}</div>{% endif %}
+          {% if s.validation_zh %}<div class="hr-layer validation"><span>待验证</span>{{ s.validation_zh }}</div>{% endif %}
+          {% if s.source_url %}<div class="hr-source"><a href="{{ s.source_url }}" target="_blank" rel="noopener noreferrer">来源</a></div>{% endif %}
+        </div>
+        {% endfor %}
+      </div>
+
+      {% if hr_report.org_themes_zh %}
+      <div class="hr-org">
+        <h3>组织主题</h3>
+        <ul>{% for x in hr_report.org_themes_zh %}<li>{{ x }}</li>{% endfor %}</ul>
+      </div>
+      {% endif %}
+
+      {% if hr_report.action_plan %}
+      <div class="hr-actions">
+        <h3>HR 行动清单</h3>
+        <table>
+          <thead><tr><th>时间</th><th>动作</th><th>跟踪指标</th></tr></thead>
+          <tbody>
+          {% for row in hr_report.action_plan %}
+            <tr><td>{{ row.horizon }}</td><td>{{ row.action }}</td><td>{{ row.metric }}</td></tr>
+          {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      {% endif %}
+
+      {% if hr_report.due_diligence_questions %}
+      <div class="hr-questions">
+        <h3>VC 投后 talent due diligence</h3>
+        <ol>{% for q in hr_report.due_diligence_questions %}<li>{{ q }}</li>{% endfor %}</ol>
+      </div>
+      {% endif %}
+
+      {% if hr_report.metrics %}
+      <div class="hr-metrics">
+        <span>建议跟踪</span>
+        {% for m in hr_report.metrics %}<span class="chip">{{ m }}</span>{% endfor %}
+      </div>
+      {% endif %}
+
+      {% if hr_report.caveat_zh %}<div class="note small">{{ hr_report.caveat_zh }}</div>{% endif %}
+    </div>
+    {% elif talent_watch_zh %}
+    <div class="talent-grid">
+      {% for row in talent_watch_zh %}
+      <div class="talent-card">
+        <div class="who"><span class="chip people">{{ row.signal_label }}</span><strong>{{ row.company }}</strong></div>
+        <div class="small">{{ row.text }}</div>
+        {% if row.source_url %}<div class="small" style="margin-top:6px"><a href="{{ row.source_url }}" target="_blank" rel="noopener noreferrer">来源</a></div>{% endif %}
+      </div>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="empty-state">本期无重大人才信号。</div>
+    {% endif %}
+  </section>
+
+  {% if what_to_watch_zh %}
+  <section id="watch">
+    <div class="section-head">
+      <div><div class="eyebrow">What to watch</div><h2>下一步关注</h2></div>
+      <div class="sub">待监管、IPO 管线、行业主题</div>
+    </div>
+    <div class="watch-list"><ul>{% for x in what_to_watch_zh %}<li>{{ x }}</li>{% endfor %}</ul></div>
+  </section>
+  {% endif %}
+
+  <section id="sources">
+    <div class="section-head">
+      <div><div class="eyebrow">Sources & methodology</div><h2>来源与方法</h2></div>
+      <div class="sub">公开来源 · 非付费数据库</div>
+    </div>
+    <div class="sources-box">
+      <div class="small muted">扫描 {{ coverage.sources_scanned }} 个来源，{{ coverage.sources_ok }} 个成功，{{ coverage.sources_failed }} 个失败；原始条目 {{ coverage.raw_items }}，去重后 {{ coverage.after_dedup }}，过滤后 {{ coverage.after_filter }}。</div>
+      <div class="health">
+        {% for h in source_health[:12] %}
+        <div class="h"><strong>{{ h.name }}</strong> · {{ h.status }} · {{ h["items"] }} 条</div>
+        {% endfor %}
+      </div>
+      <div class="sources-list">
+        {% for s in sources %}<span class="source-chip">{{ s.name }}</span>{% endfor %}
+      </div>
+      <p class="small muted">{{ methodology_zh }}</p>
+      <p class="small muted">{{ disclaimer_zh }}</p>
+      <div class="legend">
+        <div class="box"><strong>事实标签</strong><br>类型、状态、金额级别、地区、行业。由来源与规则生成，最多 5 个。</div>
+        <div class="box"><strong>解读标签</strong><br>行业整合、AI 能力补强、监管风险等。属于分析判断，最多 2 个，需有来源支撑。</div>
+      </div>
+      <p class="small muted" style="margin-top:12px">封面图片为原发布方缩略图，仅用于识别与评论，版权归原发布方所有；公司 logo 为各公司商标，仅用于识别。分享图仅使用 logo / 首字母图形。</p>
+    </div>
+  </section>
+</main>
+
+{% if share_images %}
+<div class="modal" id="share-modal" role="dialog" aria-modal="true" aria-label="分享图">
+  <div class="modal-card">
+    <div class="modal-head"><h3>分享图</h3><button class="icon-btn" type="button" data-close-share>关闭</button></div>
+    <div class="modal-body">
+      <div class="share-grid">
+        {% for img in share_images %}
+        <div class="share-item">
+          {% if img.data_uri %}<img src="{{ img.data_uri }}" alt="{{ img.label }}">{% endif %}
+          <div class="share-actions"><strong>{{ img.label }}</strong><a class="icon-btn primary" href="{{ img.data_uri }}" download="{{ img.filename }}">下载 PNG</a></div>
+        </div>
+        {% endfor %}
+      </div>
+      {% if caption %}
+      <div class="caption-box">
+        <div class="small muted" style="margin-bottom:6px">朋友圈文案</div>
+        <textarea id="caption-text" readonly>{{ caption }}</textarea>
+        <div style="margin-top:8px"><button class="icon-btn" type="button" data-copy="caption-text">复制文案</button></div>
+      </div>
+      {% endif %}
+    </div>
+  </div>
+</div>
+{% endif %}
+
+<script id="brief-data" type="application/json">{{ data_json | safe }}</script>
+<script>{{ app_js | safe }}</script>
+</body>
+</html>

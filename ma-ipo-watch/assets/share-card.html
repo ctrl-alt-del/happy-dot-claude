@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>{{ css | safe }}</style>
+</head>
+<body>
+<div class="card" style="--accent: {{ card.accent }};">
+  <div class="topline">
+    <div class="kicker">{{ card.kicker }}</div>
+    <div class="period">{{ card.period }}</div>
+  </div>
+  <div class="rule"></div>
+  <h1>{{ card.title }}</h1>
+  <div class="sub">{{ card.sub }}</div>
+
+  <div class="kpis">
+    {% for kpi in card.kpis %}
+    <div class="kpi"><div class="num">{{ kpi.value }}</div><div class="label">{{ kpi.label }}</div></div>
+    {% endfor %}
+  </div>
+
+  <div class="section-label"><strong>{{ card.list_title }}</strong><span>{{ card.list_sub }}</span></div>
+  <div class="deals">
+    {% for deal in card.deals %}
+    <div class="deal">
+      <div class="rank">{{ loop.index }}</div>
+      <div class="logo" style="background:{{ deal.logo_color }}">
+        {% if deal.logo_uri %}<img src="{{ deal.logo_uri }}" alt="">{% else %}{{ deal.logo_fallback }}{% endif %}
+      </div>
+      <div>
+        <div class="company">{{ deal.company }}</div>
+        <div class="meta">{{ deal.meta }}</div>
+      </div>
+      <div class="value"><strong>{{ deal.value }}</strong><span>{{ deal.region }}</span></div>
+    </div>
+    {% endfor %}
+    {% if not card.deals %}
+    <div class="deal"><div class="rank">—</div><div class="logo">?</div><div><div class="company">本期无符合条件的交易</div><div class="meta">请调整周期或筛选条件</div></div><div class="value"><strong>—</strong><span>—</span></div></div>
+    {% endif %}
+  </div>
+
+  {% if card.mini %}
+  <div class="mini-stats">
+    {% for m in card.mini %}
+    <div><span>{{ m.label }}</span><strong>{{ m.value }}</strong></div>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  <div class="insights">
+    {% for insight in card.insights %}
+    <div class="insight"><span class="dot"></span><span>{{ insight }}</span></div>
+    {% endfor %}
+  </div>
+
+  {% if card.watch %}
+  <div class="share-watch">
+    <div class="share-watch-title">本期关注</div>
+    {% for item in card.watch %}<div class="share-watch-item">{{ item }}</div>{% endfor %}
+  </div>
+  {% endif %}
+
+  <div class="footer">
+    <div class="left">{{ card.footer_left }}</div>
+    <div class="right">并购与IPO观察 · 本期精选<br>{{ card.generated }}</div>
+  </div>
+</div>
+</body>
+</html>

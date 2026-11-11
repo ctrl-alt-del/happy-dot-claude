@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>{{ css | safe }}</style>
+</head>
+<body>
+<div class="page">
+  <div class="topline">
+    <div class="kicker">人才与组织动态 · HR 版 1/2</div>
+    <div class="period">{{ card.period }}</div>
+  </div>
+  <div class="rule"></div>
+  <h1>{{ card.headline }}</h1>
+  <div class="sub">面向资深 HRBP、新任 HRD 与 VC 投后团队 · 事实 / 推断 / 组织思考 / 行动建议</div>
+
+  <div class="kpis">
+    {% for k in card.kpis %}
+    <div class="kpi"><span>{{ k.label }}</span><strong>{{ k.value }}</strong></div>
+    {% endfor %}
+  </div>
+
+  <div class="judgment">
+    <div class="label">本期 HR 判断</div>
+    <ul>{% for x in card.judgments %}<li>{{ x }}</li>{% endfor %}</ul>
+  </div>
+
+  <div class="signals">
+    {% for s in card.signals %}
+    <div class="signal">
+      <div class="signal-head">
+        <span class="badge {{ s.signal }}">{{ s.signal_label }}</span>
+        <strong>{{ s.company }}</strong>
+        <span class="badge">置信度 {{ s.confidence }}</span>
+      </div>
+      <div class="fact">{{ s.fact }}</div>
+      {% if s.inference %}<div class="inference">推断：{{ s.inference }}</div>{% endif %}
+      {% if s.action %}<div class="action"><b>建议：</b>{{ s.action }}</div>{% endif %}
+    </div>
+    {% endfor %}
+  </div>
+
+  <div class="org">
+    <div class="label">组织主题</div>
+    <ul>{% for x in card.org_themes %}<li>{{ x }}</li>{% endfor %}</ul>
+  </div>
+
+  {% if card.action_plan %}
+  <div class="org">
+    <div class="label">HR 行动清单</div>
+    <table class="action-table">
+      <thead><tr><th>时间</th><th>动作</th><th>跟踪指标</th></tr></thead>
+      <tbody>
+      {% for row in card.action_plan %}<tr><td>{{ row.horizon }}</td><td>{{ row.action }}</td><td>{{ row.metric }}</td></tr>{% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% endif %}
+
+  <div class="footer">
+    <div class="left">{{ card.footer_left }}</div>
+    <div class="right">并购与IPO观察 · HR 版<br>{{ card.generated }}</div>
+  </div>
+</div>
+</body>
+</html>

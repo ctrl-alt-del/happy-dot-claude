@@ -1,0 +1,2381 @@
+{
+  "period": {
+    "type": "week",
+    "start": "2026-11-09",
+    "end": "2026-11-11",
+    "label": "2026 年第 46 周（11月9日–11月11日）",
+    "slug": "2026-11-09_2026-11-15",
+    "anchor": "2026-11-11"
+  },
+  "generated_at": "2026-11-11T03:24:38.876037+00:00",
+  "lang": "zh",
+  "coverage": {
+    "sources_scanned": 42,
+    "sources_ok": 42,
+    "sources_failed": 0,
+    "raw_items": 615,
+    "after_dedup": 595,
+    "after_filter": 142,
+    "main_cards": 6,
+    "ledger_items": 6
+  },
+  "stats": {
+    "core": {
+      "total_deals": 142,
+      "disclosed_value_usd": 132920752000.0,
+      "disclosed_value_share": 0.12,
+      "median_deal_usd": 204000000.0,
+      "largest_deal": {
+        "company": "Anthropic",
+        "value_usd": 88500000000.0
+      },
+      "deal_size_buckets": {
+        "lt_10m": 0,
+        "10m_100m": 4,
+        "100m_1b": 9,
+        "gte_1b": 4,
+        "undisclosed": 125
+      }
+    },
+    "sections": {
+      "ma": {
+        "count": 54,
+        "disclosed_value_usd": 5222672000.0,
+        "strategic": 52,
+        "financial": 0,
+        "cross_border": 0,
+        "mega_deals": 1
+      },
+      "ipo": {
+        "filed": 7,
+        "priced": 5,
+        "debuted": 1,
+        "withdrawn": 1,
+        "proceeds_usd": 503680000.0,
+        "median_proceeds_usd": null,
+        "median_first_day_pop": null,
+        "exchanges": {
+          "未披露": 77,
+          "科创板": 1,
+          "NASDAQ": 2,
+          "上交所": 1,
+          "创业板": 1,
+          "港交所": 1
+        },
+        "count": 83,
+        "exchange_undisclosed": 0
+      },
+      "other": {
+        "count": 5,
+        "secondary-sale": 0,
+        "pe-buyout": 0,
+        "mbo": 0,
+        "spac-merger": 1,
+        "asset-sale": 0,
+        "acqui-hire": 0,
+        "shutdown": 0,
+        "liquidation": 2,
+        "restructuring": 0,
+        "tender-offer": 1,
+        "reverse-merger": 1,
+        "carve-out": 0,
+        "other": 0
+      }
+    },
+    "regions": {
+      "bay_area": 1,
+      "china": 55,
+      "us_other": 3,
+      "europe": 1,
+      "other": 82,
+      "cross_border": 0
+    },
+    "sectors": {
+      "Other": 63,
+      "Semiconductors/Hardware": 20,
+      "AI/ML": 19,
+      "Healthcare": 13,
+      "Climate/Energy": 13,
+      "Robotics/Space": 5,
+      "Media/Gaming": 4,
+      "SaaS/Enterprise": 3,
+      "Mobility/Transport": 1,
+      "Fintech": 1
+    },
+    "buyers": {
+      "strategic": 52,
+      "pe": 0,
+      "spac": 2,
+      "other": 0
+    },
+    "data_quality": {
+      "sources_ok": 42,
+      "sources_failed": 0,
+      "items_with_source": 142,
+      "items_with_disclosed_value": 17,
+      "items_with_verified_source": 142
+    },
+    "other_sector_count": 63
+  },
+  "comparison": null,
+  "exec_summary_zh": [
+    "本期收录 142 笔交易，披露金额约 1332 亿美元；23 笔重点交易，119 笔进入清单。",
+    "Anthropic 拟以 88.5 亿美元推进 IPO，成为本期最大资本市场事件；Nscale 潜在 350 亿美元 IPO 仍在管线。",
+    "并购主线集中在 AI/医疗/半导体：Oura 6.25 亿美元收购 Counsel Health，Vanta 1.5 亿美元收购 Pillar，OpenAI 收购 Odessia。",
+    "中国半导体公司密集赴港：平头哥拟募资 30 亿美元，登临科技募资 14.1 亿港元，芯德半导体募资 1.13 亿美元。",
+    "其他退出以 SPAC/借壳/清算为主；游戏与光伏出现关停，行业出清继续。"
+  ],
+  "market_watch_zh": [
+    {
+      "theme": "AI 资本开支向 IPO 与并购双线传导",
+      "evidence_zh": "Anthropic 88.5 亿美元 IPO、Nscale 350 亿美元潜在 IPO；Oura、Vanta、OpenAI 三笔 AI 并购。",
+      "implication_zh": "对创始人：AI 基础设施与应用层的估值锚正在形成；对 VC：IPO 与战略并购同时提供退出窗口。",
+      "source_urls": [
+        "https://news.crunchbase.com/ai/anthropic-record-ipo-ant-public-market-debut-spcx/",
+        "https://techcrunch.com/2026/11/10/oura-to-acquire-ai-native-primary-care-startup-counsel-health-for-625m/"
+      ]
+    },
+    {
+      "theme": "中国半导体资产加速证券化",
+      "evidence_zh": "平头哥拟募资 30 亿美元、登临科技 14.1 亿港元、芯德半导体 1.13 亿美元，均选择港股。",
+      "implication_zh": "港股成为国产 GPU/芯片公司主要上市地；对 HR：IPO 前招聘与股权激励需求上升。",
+      "source_urls": [
+        "https://www.scmp.com/business/companies/article/3373974/alibaba-chip-unit-t-head-files-hong-kong-ipo-plan-amid-chinas-ai-self-sufficiency-drive",
+        "https://technode.com/2026/11/10/chinese-gpu-maker-denglin-technology-raises-hk1-41-billion-in-hong-kong-ipo/"
+      ]
+    },
+    {
+      "theme": "中型产业并购成为 A 股公司补链主路径",
+      "evidence_zh": "荣旗科技 5.62 亿元、运机集团 1.82 亿元、艾为电子收购钰泰半导体。",
+      "implication_zh": "对创始人：产业买方更关注产品线补齐；对 VC：中型并购退出更现实。",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoQklxUUxsOEFxUzVJLVZPY09yM2hlN2JhVkxqLVBLTFdOT2tYaDJNRjNneVhhMnNqRlFybFRFYlNkVEJvaFgyaHFIZEVpaTZocjZucXB4RUdtMGVtSFZBZW5hZmZNUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RY3N0a2RtUjNQbjdhWHM4Wkc2SnFXcVQ5bHlzNmROSjFfQUhuQy14YV9FTlE1MlR0bHU0MEdIWlpNSkd1bjM3OVc5WFluWlNVZVFz?oc=5"
+      ]
+    },
+    {
+      "theme": "其他退出路径分化",
+      "evidence_zh": "Korai Flix 35 亿美元 SPAC、Nemi 4 亿美元 SPAC；万代南梦宫与光伏子公司关停/清算。",
+      "implication_zh": "SPAC/借壳仍活跃，但困境清算增加，资产质量分化明显。",
+      "source_urls": [
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWWdHYmRTcWY0MTlrV1VBbmg2US1MWXdsRDhFcy1GRnRaUDlIZng1V2xTR294ZVZYbDJXMVBVYVNHSHBicjRXem9tRXZJMk96STg0eTBqUEp4MTlwR1ZSTHg2M202Z2plUjdyMm5Ya0Z2WXdBeWpDaHZDTUZTanNMYjhKZ3lQb0xhR0xsaHNzTTllMWdQdGw0?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaV81a0lmcjBqU1VrNXU0QldCelRBMDUyMUpPc1lGLTdKWDdSemZjSVVBQnZsTlNHS2ZUOXo2c3hKamhCeFg3dUdaX1gyXzhBazRPdUREYjJ3d2pzanI5VUV3U3F4QlBJd2swTVNIQ21nNjJjX1h4QnVFdi1Mbmw5akVnamE2el9ldDVoM2sweGdjbG1SRWpBUXB0U2c?oc=5"
+      ]
+    }
+  ],
+  "trending_sectors": [
+    {
+      "sector": "Other",
+      "count": 63,
+      "value_usd": 3823272000.0,
+      "takeaway_zh": ""
+    },
+    {
+      "sector": "Semiconductors/Hardware",
+      "count": 20,
+      "value_usd": 3293480000.0,
+      "takeaway_zh": ""
+    },
+    {
+      "sector": "AI/ML",
+      "count": 19,
+      "value_usd": 124275000000.0,
+      "takeaway_zh": ""
+    },
+    {
+      "sector": "Healthcare",
+      "count": 13,
+      "value_usd": 1529000000.0,
+      "takeaway_zh": ""
+    },
+    {
+      "sector": "Climate/Energy",
+      "count": 13,
+      "value_usd": 0.0,
+      "takeaway_zh": ""
+    }
+  ],
+  "active_buyers": [
+    {
+      "name": "Vanta",
+      "deals": 2,
+      "sectors": [
+        "AI/ML"
+      ],
+      "value_usd": 150000000.0
+    },
+    {
+      "name": "saas.group",
+      "deals": 2,
+      "sectors": [
+        "SaaS/Enterprise"
+      ],
+      "value_usd": 0.0
+    }
+  ],
+  "heat_ranking": [
+    {
+      "company": "Anthropic",
+      "score": 290,
+      "hn_points": 0,
+      "comments": 0,
+      "source_count": 58
+    },
+    {
+      "company": "Oura",
+      "score": 70,
+      "hn_points": 0,
+      "comments": 0,
+      "source_count": 14
+    },
+    {
+      "company": "Alibaba",
+      "score": 60,
+      "hn_points": 0,
+      "comments": 0,
+      "source_count": 12
+    },
+    {
+      "company": "阿里巴巴",
+      "score": 50,
+      "hn_points": 0,
+      "comments": 0,
+      "source_count": 10
+    },
+    {
+      "company": "OpenAI",
+      "score": 35,
+      "hn_points": 0,
+      "comments": 0,
+      "source_count": 7
+    }
+  ],
+  "what_to_watch_zh": [
+    "Anthropic IPO 定价与上市首日表现，将成为 AI 公司估值锚。",
+    "平头哥、登临、芯德之后，更多国产 GPU/半导体公司可能递表港股。",
+    "Oura、Vanta、OpenAI 的 AI 并购整合效果，将影响 2027 年 AI 应用层估值。",
+    "游戏与光伏的关停/清算是否扩散到更多中型公司。"
+  ],
+  "talent_watch_zh": [
+    {
+      "company": "Oura",
+      "signal": "retention",
+      "text": "分析：收购 Counsel Health 后，AI 医疗团队整合与关键人才保留是主要风险。",
+      "source_url": "https://techcrunch.com/2026/11/10/oura-to-acquire-ai-native-primary-care-startup-counsel-health-for-625m/"
+    },
+    {
+      "company": "万代南梦宫",
+      "signal": "layoff",
+      "text": "分析：加拿大游戏工作室清算可能释放游戏美术/工程人才。",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13d2ZENmo2S25LWjl2VHFkUDZndmFBM19TcGxGaU1MZi1iM0l6RkR1Z1pReDZlUzdhYmdIMjhOYVl5OHY3QkNkNTlDTW5QcE9sWElYTmhybjVIa0JxUlJic1pwWmFYdw?oc=5"
+    },
+    {
+      "company": "Anthropic",
+      "signal": "hiring",
+      "text": "分析：IPO 前招聘与股权激励需求上升，上市后锁定期管理将成为 HR 重点。",
+      "source_url": "https://news.crunchbase.com/ai/anthropic-record-ipo-ant-public-market-debut-spcx/"
+    }
+  ],
+  "deal_of_period": {
+    "company": "Anthropic",
+    "title_zh": "Anthropic 拟以 88.5 亿美元规模推进 IPO",
+    "value_usd": 88500000000.0,
+    "region": "other",
+    "summary_zh": "Anthropic 寻求约 88.5 亿美元 IPO，估值与定价区间仍在更新；IPO 窗口对头部 AI 公司选择性开放。",
+    "cover_path": "media/2026-11-09_2026-11-15/covers/4d6a1fb901a62783.webp"
+  },
+  "onepager": {
+    "headline_zh": "AI 资本双线加速：Anthropic IPO 领跑",
+    "kpis": [
+      {
+        "label": "交易数",
+        "value": "142"
+      },
+      {
+        "label": "披露金额",
+        "value": "$132.9B"
+      },
+      {
+        "label": "最大交易",
+        "value": "$88.5B"
+      },
+      {
+        "label": "湾区+中国",
+        "value": "39%"
+      }
+    ],
+    "top_deal_ids": [
+      "3be74753b04244",
+      "77394511a85438",
+      "b34b706cc4c2ae",
+      "3d2358a0261952"
+    ],
+    "insights_zh": [
+      "AI 并购与 IPO 同时升温",
+      "中国半导体公司密集赴港"
+    ],
+    "caption_zh": "本周并购与IPO观察：Anthropic 拟以 88.5 亿美元推进 IPO，Oura 6.25 亿美元收购 AI 医疗公司，中国半导体公司密集赴港。完整版简报另附。#并购 #IPO #VC #创业 #湾区 #中国",
+    "confirmed_only": true,
+    "why_zh": "AI 资本从私募转向公开市场：Anthropic IPO 与 Oura 并购。",
+    "judgments_zh": [
+      "IPO：Anthropic 领跑",
+      "并购：AI/医疗补强",
+      "中国：半导体密集赴港"
+    ]
+  },
+  "sections": [
+    {
+      "id": "ma",
+      "label": "并购",
+      "label_en": "M&A",
+      "count": 54,
+      "disclosed_value_usd": 5222672000.0,
+      "analysis_zh": [
+        {
+          "text": "本期并购以 AI、医疗与半导体能力补强为主：Oura、Vanta、OpenAI 三笔交易均指向 AI 能力与数据闭环。",
+          "kind": "signal"
+        },
+        {
+          "text": "中型产业整合活跃：荣旗科技、运机集团、艾为电子等 A 股公司通过控股收购补齐产品线。",
+          "kind": "driver"
+        },
+        {
+          "text": "重点并购中仅 7 笔披露金额，估值判断需谨慎；未披露交易不纳入金额汇总。",
+          "kind": "risk"
+        }
+      ],
+      "implications_zh": {
+        "vc": [
+          "AI 应用与安全仍是战略买方重点；中型并购为 VC 退出提供现实路径。"
+        ],
+        "founders": [
+          "产业买方更看重团队与技术补强，控股权交易和 earn-out 结构可能增多。"
+        ],
+        "hr": [
+          "并购后整合与关键团队保留是主要风险，尤其 AI/安全标的。"
+        ]
+      },
+      "items": [
+        {
+          "id": "b34b706cc4c2ae",
+          "company": "方达控股",
+          "company_zh": "方达控股",
+          "company_desc_zh": "临床 CRO 服务商",
+          "title": "泰格医药联合Charles River私有化方达控股，目标业务初始对价4.7亿美元",
+          "title_zh": "泰格医药联合 Charles River 私有化方达控股，初始对价 4.7 亿美元",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QNGNzanNTaUtqTERhcVU3Q2FyanVHTjBnMXBhUGpZTGVwbGprR2x5cmM0NDBESDBEVUhSLVZuVzZuWnhZUHZaOVVlZ0JHSFMzUm5R?oc=5",
+          "source": "eu.36kr.com",
+          "sources": [
+            "eu.36kr.com",
+            "36kr"
+          ],
+          "source_tier": 1,
+          "source_count": 2,
+          "published_at": "2026-11-09",
+          "first_seen": "2026-11-09",
+          "last_seen": "2026-11-10",
+          "language": "zh",
+          "section": "ma",
+          "subtype": "strategic-acquisition",
+          "status": "announced",
+          "confidence": "high",
+          "region": "china",
+          "location": "",
+          "sector": "Healthcare",
+          "acquirer": "泰格医药联合Charles River",
+          "target": "方达控股",
+          "investors": [],
+          "value": {
+            "amount": 470000000.0,
+            "currency": "USD",
+            "usd_est": 470000000.0,
+            "disclosed": true,
+            "qualifier": null
+          },
+          "ipo": null,
+          "summary_zh": "泰格医药与 Charles River 组成的买方团拟私有化方达控股，目标业务初始对价约 4.7 亿美元，交易仍需监管与股东批准。",
+          "highlights_zh": [
+            "私有化交易，目标为临床 CRO 资产；",
+            "对价约 4.7 亿美元，属于中型跨境医疗交易。"
+          ],
+          "people_signal": {},
+          "media": {},
+          "provenance": [
+            {
+              "name": "eu.36kr.com",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QNGNzanNTaUtqTERhcVU3Q2FyanVHTjBnMXBhUGpZTGVwbGprR2x5cmM0NDBESDBEVUhSLVZuVzZuWnhZUHZaOVVlZ0JHSFMzUm5R?oc=5",
+              "tier": 1,
+              "published_at": "2026-11-09T11:51:00+00:00"
+            },
+            {
+              "name": "36kr",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41b0o0ZW82N3JEc2tMc2kwdVQzbWZ3MGY1T0gyZkNBbmd4bXAwaDB5NzZxSklZR29pcVpKaGgtT19VaTQxR3pwT0kwNG1oRUxn?oc=5",
+              "tier": 1,
+              "published_at": "2026-11-10T03:56:52+00:00"
+            }
+          ],
+          "hn": {},
+          "paywalled": false,
+          "startup_focus": true,
+          "duplicate_candidates": [],
+          "image_url": "",
+          "score": 109.72,
+          "labels": {
+            "subtype": "战略收购",
+            "subtype_en": "strategic acquisition",
+            "status": "已宣布",
+            "status_en": "announced",
+            "materiality": "重大交易",
+            "materiality_key": "major",
+            "region": "中国",
+            "region_key": "china",
+            "sector": "医疗健康/生物科技",
+            "sector_key": "Healthcare",
+            "signal_tags": [],
+            "people_signal": "",
+            "heat": [],
+            "country": "中国",
+            "region_display": "中国"
+          },
+          "deal_label_zh": "泰格医药联合 Charles River 私有化方达控股，初始对价 4.7 亿美元",
+          "country": "中国"
+        },
+        {
+          "id": "3d2358a0261952",
+          "company": "Korai Flix",
+          "company_zh": "",
+          "company_desc_zh": "流媒体/内容平台",
+          "title": "Korai Flix to go public via $3.5B SPAC merger with Apex Tech",
+          "title_zh": "Korai Flix 拟通过 35 亿美元 SPAC 合并上市",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWWdHYmRTcWY0MTlrV1VBbmg2US1MWXdsRDhFcy1GRnRaUDlIZng1V2xTR294ZVZYbDJXMVBVYVNHSHBicjRXem9tRXZJMk96STg0eTBqUEp4MTlwR1ZSTHg2M202Z2plUjdyMm5Ya0Z2WXdBeWpDaHZDTUZTanNMYjhKZ3lQb0xhR0xsaHNzTTllMWdQdGw0?oc=5",
+          "source": "Dealroom",
+          "sources": [
+            "Dealroom"
+          ],
+          "source_tier": 2,
+          "source_count": 1,
+          "published_at": "2026-11-10",
+          "first_seen": "2026-11-10",
+          "last_seen": "2026-11-10",
+          "language": "en",
+          "section": "ma",
+          "subtype": "spac-merger",
+          "status": "announced",
+          "confidence": "medium",
+          "region": "other",
+          "location": "",
+          "sector": "Other",
+          "acquirer": "Korai Flix to go public via $3.5B SPAC",
+          "target": "Apex Tech",
+          "investors": [],
+          "value": {
+            "amount": 3500000000.0,
+            "currency": "USD",
+            "usd_est": 3500000000.0,
+            "disclosed": true,
+            "qualifier": null
+          },
+          "ipo": null,
+          "summary_zh": "Korai Flix 与 Apex Tech 达成 SPAC 合并协议，合并后估值约 35 亿美元，交易仍需 SEC 审核与股东投票。",
+          "highlights_zh": [
+            "SPAC 路径回归，交易规模 35 亿美元；",
+            "内容平台通过 SPAC 证券化，反映媒体资产退出需求。"
+          ],
+          "people_signal": {},
+          "media": {},
+          "provenance": [
+            {
+              "name": "Dealroom",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWWdHYmRTcWY0MTlrV1VBbmg2US1MWXdsRDhFcy1GRnRaUDlIZng1V2xTR294ZVZYbDJXMVBVYVNHSHBicjRXem9tRXZJMk96STg0eTBqUEp4MTlwR1ZSTHg2M202Z2plUjdyMm5Ya0Z2WXdBeWpDaHZDTUZTanNMYjhKZ3lQb0xhR0xsaHNzTTllMWdQdGw0?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T03:21:02+00:00"
+            }
+          ],
+          "hn": {},
+          "paywalled": false,
+          "startup_focus": true,
+          "duplicate_candidates": [],
+          "image_url": "",
+          "score": 107.44,
+          "labels": {
+            "subtype": "SPAC 合并",
+            "subtype_en": "SPAC merger",
+            "status": "已宣布",
+            "status_en": "announced",
+            "materiality": "十亿美元级",
+            "materiality_key": "mega",
+            "region": "其他",
+            "region_key": "other",
+            "sector": "其他",
+            "sector_key": "Other",
+            "signal_tags": [
+              "行业整合"
+            ],
+            "people_signal": "",
+            "heat": [],
+            "country": "其他",
+            "region_display": "其他"
+          },
+          "deal_label_zh": "Korai Flix 拟通过 35 亿美元 SPAC 合并上市",
+          "country": "其他"
+        }
+      ],
+      "ledger": [
+        {
+          "id": "579844ca4bef5c",
+          "company": "Palo Alto Networks",
+          "deal": "Palo Alto Networks making another AI agent acquisition: report",
+          "value_text": "未披露",
+          "region": "bay_area",
+          "region_label": "湾区",
+          "sector": "AI/ML",
+          "date": "2026-11-09",
+          "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN2pjclhmV0hzaWlaYkcydS0wVG40dFl4NUd2X29BVVJqZ0xKNy1vRzlCRnFUdmFfTlBVOUIyVGQ0a05MODZyV015N053dWxMR2kydDVSa0FNb0Z2SDU2QVB6aV9Ub3Fuc2pKSjd5ZXZvWU5VTHJ0NjZQXzNwZWp5dURQTUl3eVIyZzU0aFY4WmNuY2N4eWJRZktB?oc=5",
+          "subtype": "战略收购",
+          "status": "已宣布",
+          "logo_fallback": "P",
+          "logo_color": "#A33B3B"
+        },
+        {
+          "id": "4f2c1e4e373f10",
+          "company": "ABB",
+          "deal": "ABB stock faces China carve-out talks over robotics deal",
+          "value_text": "未披露",
+          "region": "china",
+          "region_label": "中国",
+          "sector": "Robotics/Space",
+          "date": "2026-11-09",
+          "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWWdSS0dBSW1RaWVxUlJZLWkybVZwLThIT0pJVVJGSGZwcXViUklETHJuYjNLdENISW40QWUzNUVJRWtNSl9BdVR5YjNmYVktODVmaW5BWGhLZ0VsT2VXdUliVFh1M25hNnRvM193bEFrWEx6djVaS2l2ckxpR19VWHo1amlLUmc3SGR4amZiMlR1TVR5emZpd3ZQWGZVbUlkUHF1MjNGUWdtRWhuQ1BwR0lMVUpGMXNQa0tV?oc=5",
+          "subtype": "分拆剥离",
+          "status": "已宣布",
+          "logo_fallback": "A",
+          "logo_color": "#1E7A5A"
+        },
+        {
+          "id": "e9a17a7c2dd07c",
+          "company": "Months",
+          "deal": "Months after setting its sights on Miami, AI security startup Pillar to be acquired by Vanta",
+          "value_text": "未披露",
+          "region": "us_other",
+          "region_label": "美国其他",
+          "sector": "AI/ML",
+          "date": "2026-11-10",
+          "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRmROd1RSbUgzTXZxaElBRU8wSVZyYzg1M2k0SmoxUFkwR3ZnTG1HMHIzb1I0Wmw3LTYtamFRX1g4QmNGTmhOWXhVV2dHVFN5UnFzUFNxN0hxSmJpY2doTjQtbWxTQV82RlMtVHgyb1pXb2RLNjFjMmN6Q1Q3UXEybjFKeV9GdV80ejZQR0FkX05nbXB6UnZqZHBwZEJRa2F0R2FyaHFFNGg2YmJKTnNia0ZXd0FDcnlIcFlHU1d3VzE4Rk56bmEybE5YT3pCQmpDbndz?oc=5",
+          "subtype": "战略收购",
+          "status": "已宣布",
+          "logo_fallback": "M",
+          "logo_color": "#8A5A44"
+        }
+      ],
+      "thesis_zh": "AI/医疗补强型并购是主线，中型产业整合提供现实退出路径。"
+    },
+    {
+      "id": "ipo",
+      "label": "IPO",
+      "label_en": "IPO",
+      "count": 83,
+      "disclosed_value_usd": 127698080000.0,
+      "analysis_zh": [
+        {
+          "text": "头部 AI 公司主导 IPO 管线：Anthropic 拟募资 88.5 亿美元，Nscale 潜在规模 350 亿美元。",
+          "kind": "signal"
+        },
+        {
+          "text": "中国半导体/GPU 公司密集登陆港股：平头哥、登临、芯德形成新一轮上市潮。",
+          "kind": "driver"
+        },
+        {
+          "text": "生物科技 IPO 窗口选择性开放：Windward、AgomAb 均以临床管线为核心。",
+          "kind": "watch"
+        }
+      ],
+      "implications_zh": {
+        "vc": [
+          "AI 与半导体仍是 IPO 主线，但估值分化明显。"
+        ],
+        "founders": [
+          "港股成为国产芯片重要上市地；美股生物科技窗口仍在。"
+        ],
+        "hr": [
+          "IPO 前招聘与股权激励需求上升，上市后锁定期与保留压力并存。"
+        ]
+      },
+      "items": [
+        {
+          "id": "3be74753b04244",
+          "company": "Anthropic",
+          "company_zh": "",
+          "company_desc_zh": "AI 模型与安全公司",
+          "title": "Anthropic Seeks Record $88.5B Tied To Public Market Debut",
+          "title_zh": "Anthropic 拟以 88.5 亿美元规模推进 IPO",
+          "url": "https://news.crunchbase.com/ai/anthropic-record-ipo-ant-public-market-debut-spcx/",
+          "source": "Crunchbase News",
+          "sources": [
+            "Crunchbase News",
+            "The Information",
+            "36氪",
+            "TechCrunch",
+            "财新数据",
+            "36kr.com",
+            "eu.36kr.com",
+            "www.36kr.com",
+            "36kr",
+            "Tech.eu",
+            "Dealroom",
+            "The Business Journals",
+            "Bloomberg.com",
+            "Reuters",
+            "SiliconANGLE",
+            "ABC7 Bay Area",
+            "Quartz",
+            "凤凰网",
+            "东方财富",
+            "The San Francisco Standard",
+            "NBC Bay Area",
+            "CBS News",
+            "Invezz",
+            "第一财经",
+            "Politico",
+            "AFR",
+            "The New York Times",
+            "虎嗅",
+            "The Washington Post",
+            "Yahoo Finance",
+            "CNBC",
+            "Fast Company",
+            "WSJ",
+            "Barron's",
+            "Forbes",
+            "The Hill",
+            "NBC News",
+            "Fortune",
+            "CNN",
+            "Axios",
+            "The Motley Fool",
+            "Newswise",
+            "Marcus on AI | Substack",
+            "MarketWatch",
+            "Mashable",
+            "CBC",
+            "France 24",
+            "wandtv.com",
+            "Financial Times",
+            "Fox Business",
+            "ABC News - Breaking News, Latest News and Videos",
+            "The Standard (HK)",
+            "华尔街见闻",
+            "财联社",
+            "Deadline",
+            "whbl.com",
+            "DoNews",
+            "观点网"
+          ],
+          "source_tier": 1,
+          "source_count": 58,
+          "published_at": "2026-11-10",
+          "first_seen": "2026-11-09",
+          "last_seen": "2026-11-11",
+          "language": "en",
+          "section": "ipo",
+          "subtype": "ipo-filing",
+          "status": "announced",
+          "confidence": "high",
+          "region": "other",
+          "location": "",
+          "sector": "AI/ML",
+          "acquirer": "",
+          "target": "Anthropic Seeks Record $88.5B Tied To Public Market",
+          "investors": [],
+          "value": {
+            "amount": 88500000000.0,
+            "currency": "USD",
+            "usd_est": 88500000000.0,
+            "disclosed": true,
+            "qualifier": null
+          },
+          "ipo": {
+            "exchange": "",
+            "ticker": "",
+            "amount_raised_usd": null,
+            "valuation_usd": null,
+            "offer_price": null,
+            "first_day_pop": null
+          },
+          "summary_zh": "Anthropic 寻求约 88.5 亿美元 IPO，估值与定价区间仍在更新；IPO 窗口对头部 AI 公司选择性开放。",
+          "highlights_zh": [
+            "88.5 亿美元募资规模，年度最大科技 IPO 之一；",
+            "AI 模型/基础设施公司成为 IPO 主线。"
+          ],
+          "people_signal": {},
+          "media": {},
+          "provenance": [
+            {
+              "name": "Crunchbase News",
+              "url": "https://news.crunchbase.com/ai/anthropic-record-ipo-ant-public-market-debut-spcx/",
+              "tier": 1,
+              "published_at": "2026-11-10T18:51:25+00:00"
+            },
+            {
+              "name": "The Information",
+              "url": "https://www.theinformation.com/briefings/anthropic-sets-lower-expected-valuation-seeks-raise-64-billion-ipo",
+              "tier": 1,
+              "published_at": "2026-11-10T12:17:24+00:00"
+            },
+            {
+              "name": "36氪",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jaW9uVVRBeXFRLU93b0RieGhGNWY4N0Z0Q0xlVjBvbDNMcEtEYm5HU2swVmNYU0Z3ZFoyRXhrSXZOSXMzandENlZoSUlzdw?oc=5",
+              "tier": 1,
+              "published_at": "2026-11-09T18:38:00+00:00"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/10/all-7-anthropic-founders-will-each-cash-out-about-250m-in-ipo/",
+              "tier": 1,
+              "published_at": "2026-11-10T19:57:52+00:00"
+            },
+            {
+              "name": "财新数据",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BazNGUncwZFFSS3pqZzVpMmNHem40akN4ckZoVW4tQlI2Rl9EM3NieEJHNC1BSjNCUEJaVWZBVVJDcW4wQXBwT2ljV29iREVDUEFsbG1EVlR4QjhNNy1WeHNrSQ?oc=5",
+              "tier": 1,
+              "published_at": "2026-11-10T01:19:00+00:00"
+            },
+            {
+              "name": "The Information",
+              "url": "https://www.theinformation.com/articles/amazon-google-win-big-anthropic-ipo",
+              "tier": 1,
+              "published_at": "2026-11-11T01:01:26+00:00"
+            },
+            {
+              "name": "The Information",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbWNqUVY5bnFXcDFvQWdjWlltWG9STjdRSkRONUZ5eVptVXNuTzQzZnlHTzU0ZjUxd2hEM1J0RS1tcGFoLXE3X0xiS1QwbS1ndVVqQW5QQWRWdnIwdmp5V1F3Z1pyQVZldmtSOUdoWmd1OUc0U3kzN1VvcGFVdmgtTFpybG9JM0F5TWJpM2gyT1hqRDg?oc=5",
+              "tier": 1,
+              "published_at": "2026-11-09T21:22:00+00:00"
+            },
+            {
+              "name": "36氪",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBIMVJ6Mm9UMzdYaHlpazJHbE4xNXJsdlhiREF6eE9fX3lTQ0pkM3Fkc3hBWFRCRm05RUxaVzQxeHJlLXB3Ni1MSUJxQkRZQQ?oc=5",
+              "tier": 1,
+              "published_at": "2026-11-09T10:01:00+00:00"
+            },
+            {
+              "name": "36kr.com",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43OHY0TEFJOHUwVmJhN25FT05qdHpHNFBvenJGc2gwd1g1bnpuNWxseEFvN2kzMTYyZW1ib1M4M3FwQmh6Ukg2SlBJamRsZ3h2bjZqdTMyR1QxOEI2VVE1OA?oc=5",
+              "tier": 1,
+              "published_at": "2026-11-09T23:18:13+00:00"
+            },
+            {
+              "name": "The Information",
+              "url": "https://www.theinformation.com/briefings/anthropic-sent-banks-wrong-documents-launching-ipo",
+              "tier": 1,
+              "published_at": "2026-11-10T02:29:42+00:00"
+            },
+            {
+              "name": "eu.36kr.com",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wYVFYTVFlY0pQci02YlJmYXdKTDVjaTJDamhxR1ROZFlSWi1hbmJzOHFYUFRqQXdLeURPLTZvd01Wd2h0UTA0TENvd2ZaZjBhNlVV?oc=5",
+              "tier": 1,
+              "published_at": "2026-11-10T08:00:00+00:00"
+            },
+            {
+              "name": "www.36kr.com",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UVzY3R1dPUkxrRGRCYWRFelZ5cDBnUGQ3MWFoTFhHOUE5d2U5WHV0QlNUMW9KbzhKUnBvbWpNT2tKeVJMby1wakNSNW5wOHA5?oc=5",
+              "tier": 1,
+              "published_at": "2026-11-11T00:03:01+00:00"
+            },
+            {
+              "name": "36kr",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBSZUxHZHRCU1BIaUZyYnBBQUJpaWxfeU1SaXFaOWt5YkNaaW55OE41SEhxRW8wekFmRVc5aXI0MV9JajM3YXJlMTc0QnBsUWlVaGVqZmRVTDQ?oc=5",
+              "tier": 1,
+              "published_at": "2026-11-11T01:05:48+00:00"
+            },
+            {
+              "name": "36kr.com",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wazdIU1V3TF9IOG1aOXYwcTgxN09nTGM1TExuS3hnRklKd0JlYjVrdFMxYVlIUnVFc0MtdEdSS0FFRVJ0cy1ZR1dLTjhwRHZMd3E4RlpwOTI?oc=5",
+              "tier": 1,
+              "published_at": "2026-11-11T03:00:54+00:00"
+            },
+            {
+              "name": "Tech.eu",
+              "url": "https://tech.eu/2026/11/10/anthropic-to-raise-64bn-in-landmark-us-ipo/",
+              "tier": 2,
+              "published_at": "2026-11-10T14:00:00+00:00"
+            },
+            {
+              "name": "Dealroom",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVVpVbFE3QzZrOFdlVnZKbUhHNDlpOWJrN0tYSG9LVGdIQ3dxSHUzb2tHN04wZGpySTBGQmthTkJCMEV3N2V3UzNQOGdZRG9hQlNyNXQyQVV2bjExeDVaaFAwMFVqTnlOeU1JYmlUb2pVLUk2QmVoX2VvMlBZZDdja09RRG9WV1pQbWRtYjAzUFJpOU1aNHZBY0RxRzl3Y3NsUk54QlR5OXRnMmZteHowUWZwcVBVUEhLTjNwT1pTRQ?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T02:11:56+00:00"
+            },
+            {
+              "name": "Dealroom",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT2NIbFM5amRmVVNpelg5WjdpQk1KMXpXYkNmbGtUWnVjSGZjejhjZElCZlJYbWVBV3hGU084X2N1aW9rOVJPUWZybmNsM25sWjRZOGhXSjRvQ3JUOEZ1WnpDdXZpTVFtRlJCZWZBY0FPOVVkNXRlMUI4Qy1WQldXOWhZVnh6WTJBZ2ZuN0gwRVk0czRrNW1vb05NRjNFWDBCc1ZEN1R2alI2ci12NnNTOGJLaVZTekFfS3EzSA?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T16:01:42+00:00"
+            },
+            {
+              "name": "Dealroom",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMzVUWHlET1k5UllDc1pyQ2F5d2NIbVROMlVBSHFpTXpsREFHVXhKUTZ0a1ZZdjFwRW1LQ1d1dlRCLTNOa0ZmU211eVhJZ2NXbjlxOFZ0WkFtdlBWbl9xQ3hEbG5XdEd3Y3htNUVLTlZEUG9sbVlqZjlyMFBaeE9Pb2NtX0s1SUd0bXlLTXo3bTBGVkk?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T18:29:10+00:00"
+            },
+            {
+              "name": "The Business Journals",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVnhxbUJGM2U4YlFwM3Z1MTFxc0tzUVQ4UmF5QnhRV3pYT2RHWUdaRDZuZEo2RVhJam0yWEowUTBTQkZVb0VndFJ5cEdpOXlLSlZLcWFIZEpuM0JwUWN5aXhCMC1la2F1WTNwSEs4Y0lvLWFEMTFYeFhUV3ltZDdrU1VqWlRPd0ZMNGtTcTJodFVOc2NvT210VnlkaUZYVWN1R1d1SElYZk92VFRWcWszY194U24?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T13:42:00+00:00"
+            },
+            {
+              "name": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYXNpcTdkTG03WFpRREdMMFVyYm9HMWxmVVZkMUU1MkNpb0laSWdwSHd6WjJpYzRqdndOeWVMcXRVbGczZDBFZy1hZG9OVHN0b3dncVhVeFBYdzFCY19kbkhTMF82TW1NLXlZZ1poa292V0hRWVBRb2RsR3pXcGRhdnBzbzZRLThrd0ZhbGtEaGl3emt6bTJWS3MySGY0U2YxWVRuaEpNUV9qXzRaSkVPa1RB?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T21:35:27+00:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU2hKNTcydHJDZGEzRlA2V3BsU0k0ZDdibmxRSGgzS3RvUlh3b0hyTVZ1Tnpqa1Z2R2ZvcjdfeTV6ZEV0bTU3UG5ROXYxYUgtOWZHWUVWazkzUm5vOHo2OFhqT3V2RlBjWVkyMF9VUU8tSFlJdkVzVEYyb1VVRnRjaTlUTm82dGc2MUxBQWNBdlp0M1pqUGVBNy1hLXk?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T01:22:00+00:00"
+            },
+            {
+              "name": "Dealroom",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZXByd2hyS2Q2S1dpQWpYbnVmX0ViMWZ5QUo2OEE0YTZqWTlCcmhZcThKZ3ljc3gwVEY5dnV4amM3R19iaXplakxIQWs2MmZFUTNvWnN6TU82Qnd5SjBaTHUwc2xzZXRJYXd1S0p0ajR0MHZ5M2xHSFFsOHR5TTFEVTR1c0pDc1RPcG5CdWVnWHlPY3ZmVk4tNXhCUDI5WWdRb18yM0tsWmw?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T01:20:00+00:00"
+            },
+            {
+              "name": "SiliconANGLE",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLUI0bHEzT1Y5R3lwa1V2dHhkcDdkVF9SbUNQV1I2T0NLWEd2ZkhVdzVwOXA3RFJwM3dTRkRramxkOU4yaGhhaUhNdlE3ejFxd2ZpM092b0pMcEhZbldwN3g0M2NTRjF1TnZSZjR2LVA1VXppMUZYT2hxUlhfZ3lINU5FbWY4QlB3eUJQQ0J5TTJScG9vT2hpZDhB?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T21:33:00+00:00"
+            },
+            {
+              "name": "ABC7 Bay Area",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYjJvM0IzbWxfT1AzbEpMTDR4QzNNLVZ6R3JtdV9DR3hwUllTbHNqeC1HUFE5VWF5aW9GRm9iVkFOTjJqRXJMNUdQeUxKXzZxSkVSQVBYN1BGakJxejVVdU9BVFBLa3JkSkIzZmRiODl3bVVXZENzc1dJOUhVR3Byd0hURjlwUTZhWDRHWS1neVcwVHFZSzBYNlNkWlJPaGs?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T14:13:20+00:00"
+            },
+            {
+              "name": "The Business Journals",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPby1NRnhiY21kUnh0QWpsMUF0RElQVG81Um5IajBwaVBsS3FJN1ZzU1dwR0lNTGhDU0lRTWR1YjAxVzY4SVAwd0JTclV1TG5DUXNNUFBTamx3cFlUNXBoQXBOMXhKakxxeDd5ajd6Y2NyTUtZWlRzUEdheWZPc2lOQThEMHpJYmhfV3BiVF95dkFsRV8ydlFRdS1UbzhNaXJWQXZJ?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T17:00:00+00:00"
+            },
+            {
+              "name": "Quartz",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WU3NtdGdWWTZLNUQ3MkVMYXA5Wms0MWNYd21TdFptTUlqTlowR0g1eE9uWDFaMkJLbi13NmU2Vm1hc3pzUGo0Q2pIeGEwbVM2elBaZFRrSkRBdERubllBOGFUSlFVNng3QWxqZWtn?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T18:28:18+00:00"
+            },
+            {
+              "name": "凤凰网",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93aTdkOTFkNnFzVThJVVdLVlc2cEpwSGNMdkY3alBlRmNXVGp4Y2FRM2kyLVVpRWRqN1RQLWxva0Niems4eWtJcVJuWFlJak54Q3c?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T22:16:29+00:00"
+            },
+            {
+              "name": "东方财富",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4VzVfZUNlWUN1QWlybXVvQTkzcGc0bU1vYWNjNF9tdFdpM1ZvR1Z2d01USEtJV3JrQnhnN2hOcUNXSlpkUlBhZllVYVRjV3dnaUNoWGVlQTQ0dkxadjRGbk9GVXJ1UQ?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T16:38:11+00:00"
+            },
+            {
+              "name": "The San Francisco Standard",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10dklkc2VVX1hvaFlTTVhRU0g0UG1xc3ZCQUtlZGxySDhVajM1N0xXUkFRVkpvYU55U0VCTkFBTXI5VXN5M2EwTUIwMjZyUFJCbnZiOEdXTFhpZ25SSFVyNFFoSjVhQ1E0YWhCcg?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T17:00:09+00:00"
+            },
+            {
+              "name": "NBC Bay Area",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMGF0TFVkdU85elFQdUZ6Nkdwc0d0bXItSWJla3M1ZUxwRmxtVHFhSEdrbTBIQmhxREszbm4yRmIwMm5ZcG1KcmhmWnMtVFYxOUpPTTY1endEcXBGZ0RhNFJrdHAySVBUOGZ1SGotYk5nR1Y1T1d4ZGd5U0VzTkJ5M3NxdFHSAYwBQVVfeXFMTVBsUHhaVWtTNEpWLUJ6TUlfdi1qaTBPN2ExcUlTMFFJRW8zZVNTMzBXZThEUTdMb1gzTGxseHY5WkNuTWp1XzJ2YldpZHpKNk9mMjVNZFZkMFVSZmhpRVdkWXh6UFRFanM2REFpejRKcVNzWTE4MHowY2RzSnc5OUdXREYxTUFwcVdBZTA?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T16:10:50+00:00"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS2tyZlJsTUxna3A0dkF4RXotUTk5YmJHZkhQbUV0UFJINU84Wm1IaHU3WUhGR2JYXzVBMkV6Y2ZNbWViNHFRN3haZ1h2SzAza3FPR3NEeURsOW5VcXI3NUU4TEx4Mjh2ZHp5RjEzU1M1cWlLNTd0QnBubjVTeE5kdXdyc0pLeXFNQldITFV3ZDM0ME94aHdMYjNVUy05QUJ2LVJEUlQ2QTNCWlF3VGM1VnozcERCM3NFd3JUSGRma3VBZw?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-11T02:27:00+00:00"
+            },
+            {
+              "name": "Invezz",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVpNSk9wYzlhdmhLYTk4c0duTFpvSk9lZ0dWaWppYmVRM3A5NFBzclZUZ2gteWJCMHdTUF9qQXF5VEhSM3hhNnNaV3pLRUpwOUJKTWFEd3MwaWl6dTlhSERqdzJhRlptOS1OSXlsbmxPSUlrZV9HeWQwVFE5WDBnMXhzNmRHRmhyWDhTWTVYMTVhUkhXTmZVLWE4d0FSdDE5aDU4NGhGRnotSUE?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T12:54:22+00:00"
+            },
+            {
+              "name": "Dealroom",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRU5TVDMtanhDcXo2VDVQWDZsWllHMEY1cGtHcUFnS0F4SkozZTNJdGhrZjRWN0lPdTV1UVN3XzBjNmRCWmFHQ2lhYUlBTmg0THJrdnZzUUljQ1EzMkxCYmZyWkVOUFBWVzFfUGwyVGRsbnJuSVVRdkt2OEp6ZGdvQS1OTXE3UlduVUhpTi13dk5ta0k?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-09T18:58:00+00:00"
+            },
+            {
+              "name": "Dealroom",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSWZPSTBVNWE1eFpjeG95Y0tSMzNMMEQ2UDJSZjVuM3dKZ3hxWW5fZFB4NFFvek51djVSMjlHOEhzSVZiU3VDVXhDT1hvRDVueHBiWG9NeU9sNDZRdEc4YVpvcnprLXpEVDN1VGd0VVViWnBUbTJHWGNfLXNOS2EwaWYwUjI1bENTOGFnSzFCZTlnYlhW?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-09T20:11:39+00:00"
+            },
+            {
+              "name": "第一财经",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBianFMeFRCRHRPZ2pKTnpwaFA3YnlUWTZuazJva1JRb3RYeThvLV9PMkp6TDNTZWhiZDZfWVZ6Q3cxXzBGVzMycGptZklKYjEtQ3Bz?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-09T23:53:29+00:00"
+            },
+            {
+              "name": "Politico",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOUpZQmk5OG9JRzZEbnA3aDhjMVozdWVVcHc0UWZYZWxjZ0JRbGNYX1N3UGJnQnNqMVV2VE5taUpUazM2cTl4X1VOb3cya2ozZVNtNGRRNjhJT3dKbDZnV1Rob2M0d2N5cGhBczI5VXhaY2pGbUpVclNzby1qMXBSNmVwbjlmMGNxQ3JOREgzZzV1OFRrbWtHek9tcWJRaTJGZEE?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T13:42:00+00:00"
+            },
+            {
+              "name": "AFR",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaWQ5Nk9iMlJCSHhQYWdiMjR1SGc4TEJ5eDAwWTJSMU1ISlRzM0hySkhuWW8yZmVjQ1p4ZWs2VzZZMktyeU5zQUJSLTFvY3ZyYnVqejVySDFsc2c4WHBOOUpFWlNNdTlCUlR3X1ExSUdUYXBpTm1ya3o4MDYyOHd0RV8wMzlCU3pZMjBzajhWMFdHeHFQS3VEdU43UmtHdVFmbUJCNzhtcUw?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T13:37:00+00:00"
+            },
+            {
+              "name": "第一财经",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wN1dTeXpFSFJpTkRJV01KcXRnRUg4NS1SRmhSWkYtM2NtTmZISGdWcDgtRjEwLWVqMnExc2NxZzhwUExjYWt3czRJOXNQLWd4OF9F?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T15:13:13+00:00"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40WWRMa0xmRm9vTGdfM2E0MXRhQUtaMmc1QnZzdm4tVG5zSlJsMWxnRzJsMXhxdlJHcC1hb0NTTF8tU25OODhVdjd4Z2JpYnpHQ3BnNktJbUZQcnFrbEJ4UW5EOXR4YVI2TXU5SnhWWXp1Y3AyeVpwVQ?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T22:03:38+00:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa0R5YUh3ZWFLeEFIWkZaOWRqdUJTVWRveTdmMmpIWDR6enhRam9OX3FzUEpJMkJhUFhHclBKMHFqQldFbW4xRm9seERZNGVpOVVtcW85dWtmckM5czBtcmhzd0hDc1FyV3dmb3luank2MFhHRXNuTkRLU3k5bUFVSU1iRU01b0x3aEMyQm1BcGtmbDg5UXQwWVl0WQ?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T23:58:00+00:00"
+            },
+            {
+              "name": "虎嗅",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hNjNPdTFtV19Gd0ZWOF9kWU12cldUbEV5OE5JS2hYeFFTUldOUGU4eW9ZcUFnZXRCRXFiT0k4TzcxSTlkYlhtUTBDNWk3aFdiQ3Mw?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T00:36:23+00:00"
+            },
+            {
+              "name": "虎嗅",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5aTXJXckFJWE9tQXdxN0RfYzFyRmI3LWozUVBIQThpOGxJQnU5RGxlUHBjLXhzLU05d1dYS0htc3p2ams4ZWdnVGY4bUpLdkxBUWJVQw?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T13:56:38+00:00"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNclRTcWRENnlRX3NlYnFEWFU3c1d1dEFPRGt1RGZmSk1CeXF0RGxQV203TkVkQVhXMEJncUVjYkNXdDByaGZsWi00eGtRdmg2cmUzczdJLU9GSVAxNVlaNUk0YmVHcXhUSWdfb3dRbzJvaTlxUC1oSGdkRkJFQjQyWVY1dkM?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T21:54:37+00:00"
+            },
+            {
+              "name": "The Washington Post",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVFE0dU4wY2luc29lUDBBNmx1bFA1VUVNb000aFNwLWd2OHREbml5ck5GRWFRcU1jeUxxOTdwWVduR1p5azFHUFUwN0NBMjRMQjBIaWR2RHh2Unh5RjVZLVo1SEdyc0o5V19sZ1FDZVZUWUhaaWxBYnRHN29XRC1BMS1wVTJWQ1JZc3JWOFpkdFpMclktYVdyQ2prNEdVZVl3dW1Pb2s3SE1BZUZIanh6b3pn?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T20:21:21+00:00"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSWFvZ3RwTER3NlJEZ1FBWUI2YktNUDRaNFZWWWRnTGZsb254c0pqQy1lNHpiNmpObzlJTy11UjJkT0hwQmo2WC1tMmVVaDEtT2hMeXY2SE1XUXhmOHJINVdmZkluNF9INS1DZEh4cGxIOXZ5VktXSmkxa0M2cWhOVkFHMy1fTmVzWGF1dkx5VjVqS3paQ1BpbUprMV9VbnRySm1Gek11T241QQ?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T19:31:49+00:00"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNFd6MGdLa3YwRWRsck0xaEFGNHNwYm9nSW1idFZSeWVLVzczSG5mYy1hazd3bUppeW9NNlhTM3p0Si0xZWxYd0R0QU9ReXZONmVPMHNtMTYwRG43N3FfWEJjMXltM2pGZXRJWGxiNXV5WXVndXlOQ3E4VTBTQ3gwdzhJc1l6VTh2ODJKNFMtOXRzMWJDYS05TGl0UzR2bXBkc2xB?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T14:50:39+00:00"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRndodzlpaTVnaEdjdDBCMHNyQlVjclVGb0tXV0xEdkU4YUIxbE83eTdHUFpRN1VYQ3UybWRYckJ4Q0s5UlhZSHRILXgzN0g4MHRveHVrbUlfZnhvcV85dWs3WjI0Y1VPeXBaakY1RTlJazBsZ2NPeFBEcGVLcHRtNXl3UzZ3ZzRDN1JEcUV4dWRMN0NhY1E?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T11:40:11+00:00"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPazlCUWZlSWdNODhxbW9CM2k4aFhUbmdMZVN1T1JERW52RkNoRWRfMm1zNzZleFJDM0VzYVBKNWNVUGd5d1dnM3RtWldMZmdzR1lOWktxUi1lOG9XbzQ3c0ZMQnpjNkVrZl9vSW1zRGRLd1pFNUdTdVlIY3dWUlBWTHZmV1dxSVBVWDFtNzZyanFBdDFrMlF3X0NhYw?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T14:06:02+00:00"
+            },
+            {
+              "name": "Fast Company",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU3pQUFloamNVbERqb0EwZDI2ck9fdGphdHdNUVo3cV9UTXJMdG5MRzd4VG5HeDkwYmU1Z1cweGp0Zk1mNm1RNDNxeUU4eDZvUmdWVTNmdUV0d2hrVU05SjBmeEpuUzVLSXpMX1VBUjFMdVJlTHZaQWxnSGlaMnFzSUNMbURGeWluSE1RR0hqOHc1T21yWGdYaFZqd0E4VGpuLUNB?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T14:30:18+00:00"
+            },
+            {
+              "name": "WSJ",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWUtYdllmSW95VWkwdFI3akdQdVQ1QkpVdU1uajh2WmpTVGUyTkJYbHVXVlVOVmxCVkFyaEdROWcxZ1dxOFlSOFZJeDg0ZHE3ZXljUnM1TUd6ZUUzMWxKQld1bkFhVW9OYktUUFROdkpfN2tVV0ljWVozWEdRaEp6eTBxWDA1Z0hQd0VLY05XYXp4WUJJV3gwcWZXb1N0LXlwZS03U1FR?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T17:54:00+00:00"
+            },
+            {
+              "name": "Barron's",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1USjhqd0lCMDVDNGJneXpZbzBrVVE1WW80X28yNDVCYzg5dzhBazVsUEc4Z0UyUHRQWVVSZ2JYeGU5dHA4ZUUxZGI2M2pBNGRjVGZ6V1Z2QldrckFBdmMwT0JBc0lObTBWVUpzV0F0WFZidTBwV0hSc3dfWQ?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T20:02:00+00:00"
+            },
+            {
+              "name": "Forbes",
+              "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOHJ5V1p3Zy1aQzduTTNrMEhuaUtlMDF5alNVUE41ekl3em00empDYTlaYWFtVHZOczZNbG1XakFSQzU0anhudWVvT2oydm1WODFHQjVzc2hybWNveVZWam5xQWlmeFJNS01OZEQ2c05pUzFSNVhHT09hU0RmeURjTWpTVUp6b3VhenAxYTl0aEhjNzNrQktNQ3hGVUkxaEo2djRlcWFKVXhtcXNETk9sQmNqTzRxblRxTFlIdlVLdkJNZ1U2Smp3VGdtb1F0aXhta0Q2Z0J0bDRMWC1WUkZFY1AzWUZkUHZS?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T16:52:00+00:00"
+            },
+            {
+              "name": "WSJ",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRlNNX2c5SGV4WXdpZ2Utb2NzU0NhVlpUM3MwWEZ3bFdyVHZ5cDZGbnJSWVpEelJrZ0tCQTZrNjUyRTFaLW1JeGxucWtvcEJwOXUyQkwzUkpPQUNEYTFobG9qc3oyTVhHb1VCeDRPck1xU2lla1NtMlY5VkExdmJobDJ6U01LbHgzYjZFTmFHYzFCVjRfM1VxRVJIeE40d3REMXlqT01qQnh5TEg1?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-09T21:12:00+00:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVzhYdUhsNzNPQkZ3aVh2eGJ4NEgtNlpiX0tRaDA3UFpFclkzMWRycGVrQlhaZVRNSnVoSlFBY2tWR0dyV2JTWWRBcy1qVnZyQ0VFWWE4SkozSFgyMmdzSXdQMkVLaXVJS0dFUUh5WXd6N1UyRjFGczJvU2VycHVEemxlZkRKQk5PRWtyakNiM0dSdzllZ1ItcjlJRzcyWnhkVE0zTy1paTZpWmJhLWZPaFVpeVFvWjMwNDdn?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-09T20:21:57+00:00"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd2djQm1nM28xZmZZRDhjdlJhQlNmMW93TXo5YjNrTjhMTVpHbk81ZTJ4T1RlZ3NGd1FSRUJqeFZiV1RJeFRYMWxzRGtieWc2NXZ4YlcyTDVUZUR0bGpoOVViVmtvS0RyOGJqbkpQdXYxRGRTSkF4SVlVSXRUalVQb19na1FEM3NKZlJ4MDdTaDhmOTY3MFBJZU5NZjZwQVZXb1RSX3pqUE5sNWo2ZDQwVGU2UDVjOUtkZjdrOTY4TGdGS2pVN2VvNlJxM2JHSTBDVWhYRDJvelRzRnJIeFE?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-09T14:41:04+00:00"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQlo2aEs0bzJuZVFFVWZNSk0xX2hGWnljN2ZmQ0ZrblR3aGlzbEhsc0RhWEVpV3ZWWklaNTZHeVJWdU1INDhtazFEaXJZdmk5WFpLYVRsNVcwLTRnUW5BcnA3UEtfekNVNmNtYy1RRl9TN3cyeS1VcldWdjdDVkZQaFdfWXV5OFI5dk1iUFZISjAtX2hBNGFjaUJzMXd0dEhYWlJjZl85cnloTFNCTkx0dndMVmdtX21ZUmx4YTdYY0ducEZIRzl2RUFSd3ZEVFJHTFlLZkFIc0Jpbndw?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-09T14:41:04+00:00"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS3otd05XQmRPb0NMZWd3TUl4ZGhZc0gtRnowTm9rdlh0cDkxeEtDdFU5S0hLZTA1WTZIMU4zUzZMd2ZxV0pNZU1TeGphUkxZSVFhejdONDZsem9pUnJHc1NoRVJad0NMM1RVWlNYSFNCOHVUYjg0eHZRMmU5TW9KdHRqVdIBiAFBVV95cUxOX1hrQ3ZNQ2p4UExXV0RBQVBMZ2UwaHNITlFQRWt5ZnM2Ukk5RU5ja1BpcDJydS1oWkZzTl9ON29hS0pMOUloOHlUaWZkend2THFpcEpGeFlRMXhLY3ZZMVZjdE1QdnB6cmM3X0JtWERMVGNLekV2eTZMNklrUG81T3VxNTJZMmZC?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T15:37:00+00:00"
+            },
+            {
+              "name": "NBC News",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQanlIV01aZ3JNejFQRXFlRUVBaHpyWE15NmR0Y3VUbGFNd1UtdnF3MG1jVWZnZmdUdEpPQVBPR2tYQXE2ajFIVElBeHJxRGhpQ0gzQ0RjcTZNeTdGT1ZWamREVWdMYllXMXpvVHFZMGhxdHJPQmRNOTZuVlU3bjdGOHI3N1hOOTNoMnlBS1RTV2xRdHlyM01nc0tiSHNpbFZ5MlFmcmk5YlZDblpRbU84?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T13:16:51+00:00"
+            },
+            {
+              "name": "Fortune",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbV9mQ3ZCMndTelJNc2c1WWNMbUFzbF8tREs3eFFWNlMzV0t4Y2JMcm9xeFFJcVBmT2w4akZNVXFNQVp4TEhzaTN0THhfbUl5R2h2NjhrVXVxMWpkVzJqLVZGeGI5VWRad1JyM05xRDkyWUd3TmxuaWxPWjBUOVVFOA?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T16:21:00+00:00"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE51VG1hT2dUTmZtZ1M3THp2YTRfR0hKelZ6VldSRGxPLXA1RVNDMjEtb21IaG10Q2Nianpiek55T0lXVkNDdE1IejhoekVUeVRNVE12R1ZEN0trNmJYY05ocXpKZW5mTHRsMjdhUEpXMGVVZFZFNXpGLU5jQ0Y?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T23:46:35+00:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaUtnS210c1pKNVpEZXJ1V1JpdUdyZ0h5OGh2SzVCXzJaVGRwaDZnb0NQZUxFS0ZFWmxwbU53ZlJtdlBkOWplZHdaNkloU0xwV3hvdlpjNnh0R1FISXdMOExfc09JckJqTWxjSWlZSjZpN0RWR1kyRUF6YUlXN0dqSm5XQU5TUmFmbWpFbGlzT3FZRllaMGU4cld0cDlsaFVYY0IzV2ZNYmwxYW0yd1FDaw?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T19:55:19+00:00"
+            },
+            {
+              "name": "CNN",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbUxWTnB5dWdxMWVSOS1yclBmU0pteklCakRmX0dKV0ZVZzByMUd4dUlwbFNBbUZkOHotWk9EOTMwTFU0LVFnZHJUWnJBOHpmclRnUngtejBZbklCQWdIQmhMTEkyY3ZLU0NxTEdNZVFIaGVIZHlFNmUzOGFaOFFXLVVNTWRid0F2YTk1Mg?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T11:00:15+00:00"
+            },
+            {
+              "name": "WSJ",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWWWhzNWttUWJZVjlpX2xCcnhyRVhRVGNBVnlXWGZBWnNVbE55bm1SQVVfR2xuekhqbVJCZkVmRlZFS0xZMmZvdXVkVF9pX0g4V3cwSzZDV1hEMHBVazNRSVlPejM0ZXpWeERaWVpyZ0lDdHF3aGc?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T18:41:00+00:00"
+            },
+            {
+              "name": "Axios",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WcnpXY25VdUZRMy1MdVlJczZxWVVsMXRTaE1JYU9xMkVPZ3VuV1E5QWt5Y0x4Yi1yWnZxOHRFRFdzTkNTNWRkam1RVTRmX0ZoYWxaenhwRWQtNE40U2FMZEljbzRxbUZReWF4OXdnYW1FNmts?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T22:07:25+00:00"
+            },
+            {
+              "name": "The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTndncWk3SkwwazZRTm1OenlKTTdJUnR3MnpXSlJGR2dEdElFOVJraHhoSDAtTmhQam45VFJYZFl0ekpPR3ZNeE51Wk1wZzFVNFVfeE84T0Y1d1BRN0lvdlNvbHNlb0Z4LWlkNzNaZ2UzWkx0OWEyUm5SZzZ0bW9KemhtbkNzTnhFRUtock1CRWhoT3hPbXM5Sg?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T21:02:00+00:00"
+            },
+            {
+              "name": "Newswise",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWpCX1ZEMm5jc0NMbWNtbnh2YjlmWlNUYV9GNEZ3NzlXNVlNS3dtalZUM2ZkcE9OdC1VbjJHVVA0eWtQSlI3TGVkaHNkMGhIazR1WlViY05fZVNfT3VsMlgzY0lGS2ZnMUdRS2cwRk43OFl1OEJYY2E2ZWw2WlBNTzVVQndiU0tuZG14SVQtWFFKTW9BTi1kcW1DYUtIVGZ6ckozZGVUZG0tV09tdEo2d1JLLUZhV3VKVVHSAboBQVVfeXFMTnlqQl9WRDJuY3NDTG1jbW54dmI5ZlpTVGFfRjRGdzc5VzVZTUt3bWpWVDNmZHBPTnQtVW4yR1VQNHlrUEpSN0xlZGhzZDBoSGs0dVpVYmNOX2VTX091bDJYM2NJRktmZzFHUUtnMEZONzhZdThCWGNhNmVsNlpQTU81VUJ3YlNLbmRteElULVhRSk1vQU4tZHFtQ2FLSFRmenJKM2RlVGRtLVdPbXRKNndSSy1GYVd1SlVR?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T22:20:00+00:00"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMGZDZ1ItTWo2Z3hjdl91bUdIUmJ1S0hZRlk4dWZ3dUVBNWgycHI2Q3NSdnF2UzJzSUtfUXhONE9uT3lfcEFyeWg0RTRPMEFNV0lxbTlCamR6VWw2SnZmRktBT2ZFcTlDcEVPanBHSFdvdVlpWlRuMmpmaGo4Y21IRTd3bWYzUkNHc21ab2lZWWdTMDZNZEpkdDBwUzQ?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T18:20:49+00:00"
+            },
+            {
+              "name": "Forbes",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONnhNV2FPakhod1RVSDNLR1RFcjMtSzlVaVJ0NWZrQTl1UWctbmdjcllYWllVc1cxUEplcTdod1ZOTEM5Q0N4NUVyU08yX1QzY01sVEFqLXdEbTlyenU2SG9WNEZwR3pSRGRZQk1fNnZ6dmp5bjJYdzJlWEt0RURuaDFZYVRJenE5SHBhd1FMNmtjN0dCYWo1aUd1ZmFIY0hIS1c4Z0FnWTN0WDdpTlRNSHRJMlUxSW9neFdJXzhPYw?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T16:18:23+00:00"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSEl1ckdFRVlsT2Nlb0VPWkpRcHZwX2l5NXBqTTdUb25xa3pmT0ZEVExQaDYzbzBTbWFTZFFKTFZJUmhLa1RGelNPdC1DVGVlN1NmV1MtVTd6eXBTc183SFZJdlJmdFN0NTcxdjRldmlzSzB2S3pDWHFJeElKaEhuclNGTFkyZU9xdWlzVkFzM2hZNGlZcHY3Ml8yMUdBQTkt?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T17:00:27+00:00"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb1M4d1VnRm5QRlJjRUREb0tQZXpUYXVDdkQ4RVVFeEotck1JUlZkcFUwYlFDdGtycFhqaHFReENVYy1PcWRDS3ZfVnhmdUo0dUdONXd1Zmc4TVQ3NldrUG5RY3JCN0lKQUVqbjJnTlg5SGhMazVzYmhaeTR3czhqY19XTldxOUpuaTAtMVF3?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T19:51:18+00:00"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XV1cxYUZWZ1FPWE1PenpNeVpQcHhhS3FfM09tM1h2VV9Lc1ZPWE1xUkhWbWZEc3dBQnlMWGNsTWtHQnl1Q3NkSEkzWFhjTS1vbU8teDIyaFRKcW52allZdGFmQTd2alNIWkZtZTd5RElMQQ?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T16:30:23+00:00"
+            },
+            {
+              "name": "Marcus on AI | Substack",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00cGRfTDZZaURrQzNYT1JMX001MEJ2UU5qRVhKZmN3SHlrODhtUUhiMEd4Q1dobE5yZThLVzE2MV8wbWVUNjlmOGNKQ0NtMkpHdjB4c3Z3S1QzRTMxTFdZZ1hyRmxKanVVZDVQWWpIN0I?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T14:37:21+00:00"
+            },
+            {
+              "name": "MarketWatch",
+              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWnpEUlVCNjEzRUFpNjFtZUhVUXcwbWtrY3lwY014UDU1ZDVKNUI5RWJxdWVGWVVIS3FtZ1pMTFM2UnY5RG9rd21OenF1QzNMWTNZb1JicXd6SWtyaFRJM0EtcG5SOVM2TGotV2NkVmxONXNKa2k4WkVZcGhXYTJ3ZmlzVHMwMDJPZ1QySnpDWGRneHRxbmc3cmkyVlI2WTlWWHQwZnI1LVR2UEpVeU1meWNUYkREeDAwZG5QMDc4eVowQVpoek5KR2dLVjN0NWQ1RU1JampSZEZ1dU1H?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T19:47:00+00:00"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUkN1VHFrREJneU9DdUV5UVBuT29PM1hOdXN5aU5udTZqc21yV1VMS0VySEJqa1NrLWlhcTdYdVM1Nmo3MDdJWWtEc2JRWDVrVXBKX2tJS0t4TTg0eG4zLVJqWFBNNUlCd1hDR3YxeHlvUmFqdks1cHFQUGk5U2RaX2JuYnl5REFlN0pRX25DdU9SX2s?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T14:41:09+00:00"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZFRaS1IwRWlsMG5CWnhCV0pEUkdtcjU0MHY4a0Vnb0RFem90WWl5cFg4VXhqcmlOM2VzaVZnY0ZfSVJ6TnU0SE1wbFNzMVpaV0ZIcHdURFBoQnNsY0Y5cktFbTVlV0FpSnNpcF9MVkNlWUstWGtKU0ZicDZTQmpCdUNyczlPemVpRF9HRExBdExqZk9CbU96bjFqVV9HNVh3NWowZGlMcHBHUnRtRkpYVzYtTjY5cC1iYnNXcENzTDZtZw?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T19:05:48+00:00"
+            },
+            {
+              "name": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3UweUVvdTczclFmbWg3OERiOW5sSGk1S0pOX2hHWE1UMVJHUC1TbDlEWERsTGE2d1lBTUNwUEZGWkZrOGNRWDB0WExQNXFuT2JBTEpQRVJOandHMXNzUVRsbktGMV9lNmFFMkRIM1UwcHZmQjRiVlhob3IzODFxYjV3STFGOTVYSTN4MDk4MlNvcHNZNVlNNWJwTy15TFFxYUNCbEZxWUlVQ29tQnNBbzB2bw?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T20:58:08+00:00"
+            },
+            {
+              "name": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWm9pWV9HZDRpdWFPUUFmVF9CWkFDTzBmenFqX2l2OEl1SlJPdFVuRHFKRVMyWFN1WG50dXJSWVk4eEg1eHAtUVVlQjBQUWFqVmxvNG9xZk94RG9NbHhNUjB6NG04ZXdCU3lOVXdLZnVMNFh1QzF3TmJGa3QyX1FkMWU2azcwWGYzSjFHNEVTWEJZOWVmaUt0T0lDWGRVOUZEaEJHazdYZEEzQjhadmxrRg?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T22:35:28+00:00"
+            },
+            {
+              "name": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWM3bkE1c25YS0VvbWsxZG5GNHNETWtZbDFNYXlpcmstY3R2QzBqMEZsdVBvM0hteEt0YldyV0RkNUstQWFTdFZBRUp0Vmw1WWVtbzRHdFhMbkFXd3VIN05JTGdzeEZsRU5mY0xJejRZcVU4YXBMbHAzTDhvazdENE9ETHlsNkcwUmVuZUpLMFl2T21Dc25Zb1BKY0tmMkJGZ0pHeFEwc25paUlH?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T14:45:06+00:00"
+            },
+            {
+              "name": "Mashable",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iMldiamFuYmd1eXY1WlJqWkhJeW11UXpWRWRaU3dTUEhXRWNXaEtIUHpRaDg1a1NNM1d4Z0tlYVBmdndmdHpTVkN0cGhaRW1MVmRmQ2JsTWx5aVpPWS01VTQ2S0MzWWNlc1E?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T22:21:04+00:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcThEcWRSYlEyS0I1Rnh6djMwejk3QmdrTTFwQlBXczQ5UTdwM2hRVGdDbndfQUVER1F5SnlvSklVX0ZOd0Zyd0VmWWJBV1FvODR1WGw1UmFlMjAyMUNqdTBZNjVjcVUwc2FwOTlJUGU5ajNWSU1kM1BGTlg2ZFdRRHFPTmtsSzFGUVcxRW9ScTh5Y2o4YkN0ci1BNjRPbzNMYmpWT242MXNEYlI0?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T18:59:38+00:00"
+            },
+            {
+              "name": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR2ZWU3RnWDVHSnBiVmkyWkNlYk84WjN2enotTW1yN1dSQk5HNkRRbXl6SHIxSTZKamotRHVuaXR2TGF5TkkwM0xOOVVFNDNKamlJMFkzY2ZwQVZOOUx1R2ljcUsxbjdJako3WF9BQ1lYM0VhRzE0MTcyNnJsbFlXWQ?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T23:48:36+00:00"
+            },
+            {
+              "name": "CBC",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NaFJMWVZha2g0ckhoZ3ZBSHREekpic1JpTklORkJlNnA3LVpCY1E4Y29ENFZ5WWYyRW5ndDNIWXZEX055Y2hWTU1Yd2ZZWlBOc2xqNnlKVUFfRnc5bW1LenNlZ0trOEE?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T16:37:05+00:00"
+            },
+            {
+              "name": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVW9KZE44bUlsMVhXeUdBQ1NZVEFKTDMzUll2Q0dJMXNudUVqN0JuU2l0clI1YmRfNjV5NTZ0ckJRalZ1RDg3OWtvRGRNbC11SEdqZm93RVlZY1JPalMwSTF5TWUwVHFpdFNucXJlRGQ3Mko4dm1HSko0VTZvOTVYOGd4aFNNTm9DRTNSM1p1SVY0SlJRWmt4XzFVMnJhbnBGY3VmRlBvS19KYXNTWlpNZw?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T20:08:15+00:00"
+            },
+            {
+              "name": "France 24",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNnpVeWNQWXR1TXJaT3dQck16VE9XUkpIOVViSFA4Mk1IblpLRXZveXRJd19xRFM2aWFSU1VOeU5XM0ZLd1Q3aGlQd2J4a0NfTUZ2WGdTTHRVUVU1VU5ON0g3WVBWdEhNRXhBRTh4RnhwUU9NUThhMm5QcVBjZ2pselZMTFkxazMwZld6b3IyVnpOQUFOeU8yX1pfaVZEVURvWlZ6WVUyeVV2RWZBWGxRVw?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T21:39:05+00:00"
+            },
+            {
+              "name": "WSJ",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS2JqUjg3T00tNlVlM3M5ZzlqNllfV21zdWVTVndMemMyOVNUQ2liVm1NeVRPbTJTWG52VElEOVlHX2lfWVVCblQ0OHFqTzRpZVBfM3N4ZVNnM3ZyYmJpa3lZcVBFQTUzc0diTThRZ2NpcXhCV2szR1lMTm9Ga2s3cXJyY21fYlctaTZv?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T17:45:00+00:00"
+            },
+            {
+              "name": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYlNkM1dxWlBGUnZ2WmxNcUZpSklxdWViRmpKNmxpYnozTi1wd2VaMG5uWGpwQ1hFcmtYOERQOTNrdmdMWjVhb3FlQnJ5ZjNncHhsQ1lxR3VXU2JvYmRCWVY1LXVCN0lBSVZ6WGZSdDgwTmEtM01WT3BsVld1eEZtcDFhODFnY3ZUeWwydjA3UTNxek40cFVrbUxMcjF3QksxNlNDTjMzT2w0YzN3N2hOcmV3?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T18:39:29+00:00"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU1ZQUzdmX2xhbmZ1ZGpYY24xMzdNdEhtVElfd29KcXJJSXZSUzFMR2poUWNSOTFCQWllcEJMeWJGY3FBcmdhaUQ0aC1nMy1QUGRPTFI3U2tJb3hMTVZoaXlTQmhkTGJoQ25qSHlGc3lheWh1cGlMYUJYQWJEbm5OZ3ZuSjFoVjU1OG5mVkFFQW1aOTNDUUR2ZG5HcjRWTDN4?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T17:38:48+00:00"
+            },
+            {
+              "name": "wandtv.com",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYndHbDI3SFRidFNjNkUxMUtRSlNDLUpiblJjaGxzdVIxQ3YzVDRCWjVFcXdZTndFMV9zeEx2S21MRFJjOW9idkM2dVhsYmdGN3JMOFdORnZ3X0VUUl9EOGdOMGJPUGYtT1Q4aWd0YlluMWIxMTN4RkllODJsaUZRcU5ldmNlVGs0ZUpoMGo0NS1HODJiWi0xUTVn?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T23:10:00+00:00"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVE1MMUQwRTY4bkZ2NzJWYkxWSXlDcjBxOExzMTlRLWhEMFJRaUZmQmpscjNhelp3WGVUSEMtNkJPM2VLUVAtOE5BQWNCTEV1U1V2RjB3cmVYOGpUZU8zU1l5dnZLSHM0RzcydG0yZVEtSjRIRExuNzJTenVUaDRXRFI4Q2dNOTdRY1oxSzVxcGRrc0lacHFzdHQ2eGlKOEsyMmZmdWhsQllQS3Y1eG93Mg?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T22:16:49+00:00"
+            },
+            {
+              "name": "Financial Times",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMDRuVVJGaW5SRDJpZ0lURXRWeGFITHpXWlBtOHF3N3BBM19XVHZBTmZmOFBZaUU2MW01c3I5czhLOWU1anlpdExYcko0SVlnOTlrMjFWUW9VQnZTeVdEM29TWUV2QUpzZDdjUU92V0VBMFRjb0hLNFhFS2o0VUY1X200TmE?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T12:06:30+00:00"
+            },
+            {
+              "name": "Fox Business",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxZVdXYUpLVmRKN25jMVQxNFc3S0V6NU50Y2VmOHBmT0JfMF9WdXNxSzJBSTZWNlZQZnl5a09oLUJiNUlvWnNQZkdhQU1fV3R4cDA2VFpBbThNSEk?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T21:49:23+00:00"
+            },
+            {
+              "name": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUGZJVjVla0UtT3MwdHFOTXpWLTdVWlEwSFFwaF9tSDg4R2VoY3pENS1NQ29UOURwUXN1UGxxdTB6NnBUOFowYks2Tktmb09IRGh3VEVmZzQ1NGp5U3hVZk1lallwdHJSZzRoMmdhNVU2WXdPSmgyUzZIVzJlQXUxaFdzbUxxcUJTQ3NfMDJIbDNTVGxUQ2syajBaS0F6R29ZMzZPWDBsaDIwcmJGcWsycHIxRQ?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T06:27:00+00:00"
+            },
+            {
+              "name": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcC1pSHlKeWpZMHZRX2hvSU5QZHh6X1BXdEFpSGRYNU41c3lDTUpuQllUQTg2MkxBQ1J2TlUwMUwzY0lVVDdKRV9nS3BwYlNPZ25zbUE2cW5qa3U2Vm9LN2pkS21pcEctSGtPVFNNc3Q5WXJoOXhRNnJoVDR6M1EyOGtrd1NDYlk?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T19:12:23+00:00"
+            },
+            {
+              "name": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWV9wYk9oSGNvTk9KcFNCNVJmTEZreGZ4NGd3ZXg1Vnh1VHV4a3cxVjFsMWVfYjRlUDZoTl92VUhfN1pTNnVvZHBuMmEwY2VqYzNwQmxpbEJRSTNPb2pqOUdwNVJ5Q2ZwNkttN29UZXpoWnN6WTcxUThTdG5NSU82UTYtWjRxQjVSZHNZdm9COU14ak91dWYzNzM1c2E0QkVxOWl3MkZXWmpFUQ?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T19:00:29+00:00"
+            },
+            {
+              "name": "ABC News - Breaking News, Latest News and Videos",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNk95ZzNlVmFjWVJld0RVQUl2Q1dDWnFrNkdjYTF1UG1qS21XUFV3Y253angtSGhqaXMzN1NoU2UtQjVaYTFXVW9oRHRPaHgzZ3BZQjFPRkk4dXdfaU1ibFFjVDNBTE82M0ZxZHVtdHRaVmx5VGhWd2JYZnJZeE02SVlvM3BEcTI3UUR0dVR1VUlrUTQy0gGaAUFVX3lxTE0tdGU2RXhCbGtxNWh3SEdTa2dROVNHMGNiQWNDSnlnZ29EQ3M0SVBIODJaX2t5eHlTWDg4QW1rMzhpbjMwTzZJUGdDV3ZibEM3bEJ1bTNZbUJCbm40QU9MdTN4VlVmeVJJc2w5YjJFNElRWG9HSUtOTW90Nzljdk5tMUpGcHB0a2l3RThnSHY2cHdQNHZBYWxHU1E?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T13:59:10+00:00"
+            },
+            {
+              "name": "The Standard (HK)",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS3Y5R0hqRGVUUHpOTTl2V0U1RXpiWWdRTVZfQkpmT2lrUnFlakFxQzE3U09ONWtxNWpQZVRJNHZCUmdYOHNuSVQ3bnhEc04td3c1dk93eEE3U09mM1c2WEpBYWdxUVotNjNXWmhUN2ZweS1jVE5QZ3NUN0h2NHBKV2ZCU3ozTmJfRGM3cWpPT05hRnZtZDYxd2h2VFlTT0d4LWZpUDduMDZoWGtoMExFWnpxcw?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T13:16:42+00:00"
+            },
+            {
+              "name": "华尔街见闻",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YWDFmbzRkSnBncmxhejZfWnRMMTNqUHl0MmItanExcDl1U0hyNGxpdWlQeWgzYk00LU9tcE9sdlBWc1MtXy1rbE1VVEFJWDAzNGJR?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T22:55:28+00:00"
+            },
+            {
+              "name": "华尔街见闻",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBucXlqM0xCYXZYTWlwNE5SaU5VeTJQUWRSODh3WW5LclhpbHJCQW1BaFFVX3NfTzJQcnZQaExTNDVQbVhUUGVjZlhQcGpwdkhhaVJJ?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T21:11:55+00:00"
+            },
+            {
+              "name": "财联社",
+              "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBvanEtTmhJeHpiT1pJLWlVcFNoQXNDaVRDbHd3eHRFMmNYdzh4QWczczBTM014OEJiVnBVOFNTTmRMeURuTk9Teg?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T13:15:10+00:00"
+            },
+            {
+              "name": "凤凰网",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JZF9HSExKLXpTRXBJMXA5OHhNeWdHd0pGUG9STnVKR0hNVEl3NGxxcWdXZXlxUTNTb3V0MmFwWXV0Si1ONkYzaXctZ3dhTWVZdXc?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T23:35:24+00:00"
+            },
+            {
+              "name": "Deadline",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XY3gzTzBxV3lsNkpySHF4eTBxUm8yaDFhay1vWDVCT1gySTN6QnJpZVRJX3VyV1VPZkUxVzFkMzBSRmdBUkJMQlR6MWUyOFVMWmYzalZqNTg1V2J5YldLZFhxbFVJaTZPNmtsd3c2RkU3MU43TkRIa2VnTGYtQVk?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-11T00:26:00+00:00"
+            },
+            {
+              "name": "whbl.com",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMThSWXpsaFRpZjBPN3k0NWtrbjlCaVdidmhrRVNlS0t3RjRJeVdJTGpiY1pyVmtDZzZHeHZ4Y1Btb0tGMFNuYk82Q0JaQng1a2J6N3lsb0tkZVg3Vm1LT2lCZ1pfS0dsRmRyaE9ZRjJSbmZJUUgyQ2Eya29GS25kUUxfMGdjQXcxTDRlZ2VfbWFCLUND?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-11T00:08:11+00:00"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcjFwZHRWdU1KX1lVQzlmS2tLcE1EemFWd2trLV9Td2NtemNvRGdjbHVEUjJySldqUjRqaEtpZGpfck9QWkpCcmhoby1ERHFwSk4ySkNMQ2pQbkZsbmJXUm5NOTM3Y09XZnl1cEMxcjhZVFpEYTZDX0ZHRHNhVXdkZFdIOExqa2tHZC1qM0xuazYzRENHZzNDYUo4aVBSck5IRHc?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T17:28:21+00:00"
+            },
+            {
+              "name": "NBC News",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcDg2LVZvUnBtQmhXbjMtWEpHMGZMeWNreWVzQU1aYnA1eE1Tbi0yM2lzemlFbGVibS10NFVCeUhJU3RjWjhEOGs5bFZDS2ZTVXR1TDNTWXVkSWhXb3FNSTkyMUJmOU1sbnNFQklKTHhMazh1ckgwRGE3WmZxc2czSHJreTVzaTZkUFk1RQ?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-11T03:09:42+00:00"
+            },
+            {
+              "name": "DoNews",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0blowMTZiMmxOdVozNW02YXAyUkdxb19kYmlZRUVId05hMUxubEtXVDV0TndhdlZFUWJtNEYzU2F6X2s0RUk2Yk5vU1FteEViNkk3R2Z5ZUx3TlZVZXc?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-11T00:36:54+00:00"
+            },
+            {
+              "name": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUTgtOV9zN3Ywb2UycWxaSlNwOGltSV91cjMtRWdlNnJibWhnTVgtQkZkd0ZYU0NweVB5MEhaMkd6ZVNpUXlra3JiQ2ltcU4xUUUta0pPV2dqb19uWWpLZWVkanNqTnlsVEo2YmdFeGw2M2dNcGtGVHdGb1hBMTN4MFRteXhkbUctZWIxSURUQjcxczZxbmdtbGQ0d3ZLWWJCcjFQQVpwb1pjNHNzWlE?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-11T02:33:00+00:00"
+            },
+            {
+              "name": "Financial Times",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOemcxaS1wZzZyUGhITkh5Unh5cnVndFpLa3cxc1ZwLUxVeDFmUVBjREdnVlU2NFJIMWxhYW5OX243TVhJRUVCeXFFY0ZrelJWVzMyLTJ2R1BVUnQySmtsck5xWWJNUU5RX21HMHF4bVNBMERHSGxQWEppbnJVay11dDFCb2c?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-11T00:30:25+00:00"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOU3JDTlRpUnJBd3B5dFpHcU1KX0RmWE5HN3d4TEN5b3JaZjlLQjBGWmYtcGQ2cF9hbjBLR0Q1X3VRQ2J2c3JCQm90c1kzbk1VcGxxOU1ITkJRYkZLbmpOd2o4QzZ2ZEFSc2NRbGZtSXJDQ3IwNTVaTThJRDAtWUdUd0RLWQ?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-11T01:26:00+00:00"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX2xWUGd3ZGl1T0lMWGtiSWpvUnplVEFORXBXY3J4ZXBIYm50U3U4U2R2OEwzTkNQZEYwM0tQckhWQkF1VnN3UmJjSUdZOEdEc0ZsbnZ4bUxpYmtYbFlNTlpZMmJ2ZHp0eF93bTY4enZIWUNtWUdQZ2doYVIzaDlvSFR1LWdOWFJneHpXbXl2bGNJdzhrVWtTbTBSSXZlOTg?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-11T01:32:53+00:00"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbm5ldjA1dUkzYjI1YmxfTk1uWThsdzhvdTg3aWFaRXN1UFFjNlJSbXZaMjhXc2Jxc2RKNTNGT0JZaVY2LUNmWEZyWS1yOGZYb25PWHJfUXJraDRKYk1Oay11SjFpZGFEdGtsWEdTZ2pHd25zbUNYazNyMzdaQ3ViTm5LM0xSWGQ4RUl5UjkzaWpvVWRsbFZkSzFhLXVoWi0xN3h1NnEzMGw4TXcxVmNJTXh3YUxJZw?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-11T00:24:16+00:00"
+            },
+            {
+              "name": "Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObHU0YUV6SVNZbkU2Q2ZuRVFfNDhqbXpLZ3FEVVU5M3QxV0FpQXAzeTF4Y0w3ak1LRmduSmJRdlFXOHlQSHZZeHpLUmtrVWQwTXUxd2dlcTJqQ2dnZ0l6d1RDbWp3SzY0TnB4SzFpTWh0WXMzN0dHUU5tY1JpZ09hSTVlaXpnWXp5SmNxdzdPTUFpd1k0aVd0dTV2SWkxNzExUE44RlZTQVNaUEk?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-11T00:02:46+00:00"
+            },
+            {
+              "name": "华尔街见闻",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FRzh2S0VzSnE0a0pxQ1pFcnktZldKSWxvZml2aVU4VjQ4R0Y3MDE1SVdWTkEzV2dyX1BNSzh6NXJOdllQTXZEZFAyYWhQcFdqX3F3?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-11T01:23:49+00:00"
+            },
+            {
+              "name": "观点网",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ucE4tdWZYZ1BVVFc5cVVKVTA4MlpQaGVMdE90SWRPRDJCNHF2Tk1EbTNlLTMxWlIzQk1aZXJ4RjB4M205QktYdVo5WkU5OWZtQmZqbU5IWDFGWDl1aEpFc1Z3?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-11T00:15:19+00:00"
+            },
+            {
+              "name": "Fox Business",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2V2xrUGxaSmRYNlR5R19hMkdYdmhuQUNBek12UjdVbHJua0dpRFc4YkRkNDZTSDEtNDFKdjF2V2VyajZwWkpoYm04NHZGV3Y4YzlJT1k2UlFZdWc?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T21:46:17+00:00"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcGFsdHBGV1pEdTdCM21oR0xpWmlMcWNZUDVieVJHaDFMZkpqRzJFcHVpaW5tTGJ1aktvOGtGU0RGNy1aRmF0Y3ZOaUU5a0hlM19qYXBLaUJJV0RfTVhQVXg4R2ZORjZWUUcwSWFfQklqV0VXbDRlWGhrdDl5SHFWUDcxeWxwbkxFd0hlRzFLQ0Zkc054bFZmUEVZU1d0bTc5OTFvS3htenBSeU82?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T11:14:24+00:00"
+            }
+          ],
+          "hn": {},
+          "paywalled": false,
+          "startup_focus": true,
+          "duplicate_candidates": [
+            "f84ebc3bf30661"
+          ],
+          "image_url": "https://news.crunchbase.com/wp-content/uploads/IPO-on-horizon-1024x576.jpg",
+          "score": 126.47,
+          "labels": {
+            "subtype": "IPO 申报",
+            "subtype_en": "IPO filing",
+            "status": "已宣布",
+            "status_en": "announced",
+            "materiality": "十亿美元级",
+            "materiality_key": "mega",
+            "region": "其他",
+            "region_key": "other",
+            "sector": "AI/ML",
+            "sector_key": "AI/ML",
+            "signal_tags": [],
+            "people_signal": "",
+            "heat": [
+              "多源报道"
+            ],
+            "country": "其他",
+            "region_display": "其他"
+          },
+          "deal_label_zh": "Anthropic 拟以 88.5 亿美元规模推进 IPO",
+          "country": "其他"
+        },
+        {
+          "id": "77394511a85438",
+          "company": "Nscale",
+          "company_zh": "",
+          "company_desc_zh": "AI 云与算力服务",
+          "title": "Nvidia-backed AI cloud Nscale may push $35b IPO to 2027",
+          "title_zh": "英伟达支持的 AI 云 Nscale 拟 350 亿美元 IPO，或推迟至 2027 年",
+          "url": "https://www.techinasia.com/microsoft-exits-uk-data-center-deal-nscale-report",
+          "source": "Tech in Asia",
+          "sources": [
+            "Tech in Asia"
+          ],
+          "source_tier": 2,
+          "source_count": 1,
+          "published_at": "2026-11-11",
+          "first_seen": "2026-11-11",
+          "last_seen": "2026-11-11",
+          "language": "en",
+          "section": "ipo",
+          "subtype": "ipo-filing",
+          "status": "announced",
+          "confidence": "medium",
+          "region": "us_other",
+          "location": "",
+          "sector": "AI/ML",
+          "acquirer": "",
+          "target": "Nscale",
+          "investors": [],
+          "value": {
+            "amount": 35000000000.0,
+            "currency": "USD",
+            "usd_est": 35000000000.0,
+            "disclosed": true,
+            "qualifier": null
+          },
+          "ipo": {
+            "exchange": "",
+            "ticker": "",
+            "amount_raised_usd": null,
+            "valuation_usd": null,
+            "offer_price": null,
+            "first_day_pop": null
+          },
+          "summary_zh": "AI 云服务商 Nscale 可能在 2027 年推进约 350 亿美元 IPO，反映 AI 基础设施公司的高估值与资本需求。",
+          "highlights_zh": [
+            "350 亿美元潜在规模；",
+            "AI 云/算力资产成为 IPO 管线重点。"
+          ],
+          "people_signal": {},
+          "media": {},
+          "provenance": [
+            {
+              "name": "Tech in Asia",
+              "url": "https://www.techinasia.com/microsoft-exits-uk-data-center-deal-nscale-report",
+              "tier": 2,
+              "published_at": "2026-11-11T01:57:20+00:00"
+            }
+          ],
+          "hn": {},
+          "paywalled": false,
+          "startup_focus": true,
+          "duplicate_candidates": [],
+          "image_url": "https://cdn.techinasia.com/wp-content/uploads/2026/11/1794355609_1792452544_1789781598_1758176985_68a10da81b16ba25d4c126b6_nscale-huang-p-1600.png",
+          "score": 120.44,
+          "labels": {
+            "subtype": "IPO 申报",
+            "subtype_en": "IPO filing",
+            "status": "已宣布",
+            "status_en": "announced",
+            "materiality": "十亿美元级",
+            "materiality_key": "mega",
+            "region": "美国其他",
+            "region_key": "us_other",
+            "sector": "AI/ML",
+            "sector_key": "AI/ML",
+            "signal_tags": [],
+            "people_signal": "",
+            "heat": [],
+            "country": "美国",
+            "region_display": "美国 · 其他"
+          },
+          "deal_label_zh": "英伟达支持的 AI 云 Nscale 拟 350 亿美元 IPO，或推迟至 2027 年",
+          "country": "美国"
+        }
+      ],
+      "ledger": [
+        {
+          "id": "1dc62cef655807",
+          "company": "Korea MBD",
+          "deal": "Korea's MBD prices KOSDAQ IPO at $10.4M, 27% below its range",
+          "value_text": "$10M",
+          "region": "other",
+          "region_label": "其他",
+          "sector": "Other",
+          "date": "2026-11-10",
+          "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMmJ0Zi1iOHpvUHY1eEZrSmVfR3RlNXhxYWVsR0VScGVGUi1yeUstZ19udktnbGEwUzVxc3doMnNsdkFDZHRHU0ZBU1Y4eTVGaFh1bkpWZEMxYk8xWjdtb0daLVEtVFFoUTFYM3VXN3FpcXVsN25uN0VlSmNjenIyMUFROGYwZ09zbUFxcHhBeXFJN0RpYWc?oc=5",
+          "subtype": "IPO 定价",
+          "status": "已定价",
+          "logo_fallback": "K",
+          "logo_color": "#6B3FA0"
+        },
+        {
+          "id": "882016075214cb",
+          "company": "MBD",
+          "deal": "MBD prices Kosdaq IPO at $5 after 187-to-1 demand, raising $10.2M",
+          "value_text": "$10M",
+          "region": "other",
+          "region_label": "其他",
+          "sector": "Other",
+          "date": "2026-11-10",
+          "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSGg0VU9UTWQ0LWdOaHFVWjBuU3Y1OGU0NlpDU1hicTJvRENOc1dINElrT1hYODJqR2NFMG1xZkRmT08ybVAwS3d3XzlCQVRsQ0k5NlM1c0ZzMnRWWjBkNFdZU3ZZb1AwaUhlY0FDWTVjbGE1UjdMT0NXVVB2MENEOXhlNU5GM2ZMaTVDdUNTVHdJZ2hXZzloQzZyMHk?oc=5",
+          "subtype": "IPO 定价",
+          "status": "已定价",
+          "logo_fallback": "M",
+          "logo_color": "#2F6F8F"
+        },
+        {
+          "id": "05c228869ffb15",
+          "company": "又一家GPGPU",
+          "deal": "又一家GPGPU上市公司来了，开盘市值140亿港元",
+          "value_text": "未披露",
+          "region": "china",
+          "region_label": "中国",
+          "sector": "Semiconductors/Hardware",
+          "date": "2026-11-09",
+          "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BSlFzSWpLdms3X3p2VTVoSEUyQnN3RmVaU1RrV1o5S2VHZkQxeHItYW9WYkFJYWdvTDZJNjRZWEhsbFFJZW41MHlBZUxlQQ?oc=5",
+          "subtype": "IPO 申报",
+          "status": "已宣布",
+          "logo_fallback": "又",
+          "logo_color": "#1F4E79"
+        }
+      ],
+      "thesis_zh": "头部 AI 与国产半导体主导 IPO 管线，估值分化加剧。"
+    },
+    {
+      "id": "other",
+      "label": "其他退出",
+      "label_en": "Other Exits",
+      "count": 5,
+      "disclosed_value_usd": 0.0,
+      "analysis_zh": [
+        {
+          "text": "其他退出以 SPAC、借壳和困境清算为主，传统 IPO 之外的路径仍活跃。",
+          "kind": "signal"
+        },
+        {
+          "text": "游戏与光伏出现关停/清算，行业出清信号明显。",
+          "kind": "risk"
+        },
+        {
+          "text": "要约收购为游戏资产提供流动性，但估值折价需关注。",
+          "kind": "watch"
+        }
+      ],
+      "implications_zh": {
+        "vc": [
+          "SPAC/借壳仍是部分资产的退出选项，但流动性折价明显。"
+        ],
+        "founders": [
+          "困境资产可关注并购机会，但需评估负债与整合风险。"
+        ],
+        "hr": [
+          "关停/清算带来人才释放，游戏与光伏团队可能流入市场。"
+        ]
+      },
+      "items": [
+        {
+          "id": "4e38f8ecf6f988",
+          "company": "亚玛顿",
+          "company_zh": "亚玛顿",
+          "company_desc_zh": "光伏玻璃",
+          "title": "骑形网络拟受让亚玛顿20%股份成控股股东，Hitcard曲线借壳上市路径浮现",
+          "title_zh": "骑形网络受让亚玛顿 20% 股份，Hitcard 借壳上市路径浮现",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FZkstSmN2VHVNb1ExNXdXSDJzWnpqSTlzSTBHbk9BTno2T3oyQzJOZGxKazVqOUpYdUFDX3JTSGZJZTJUbEQ4aVpXWjhoWVlNVVN3aQ?oc=5",
+          "source": "虎嗅",
+          "sources": [
+            "虎嗅"
+          ],
+          "source_tier": 2,
+          "source_count": 1,
+          "published_at": "2026-11-09",
+          "first_seen": "2026-11-09",
+          "last_seen": "2026-11-09",
+          "language": "zh",
+          "section": "other",
+          "subtype": "reverse-merger",
+          "status": "announced",
+          "confidence": "medium",
+          "region": "china",
+          "location": "",
+          "sector": "Other",
+          "acquirer": "骑形网络",
+          "target": "亚玛顿",
+          "investors": [],
+          "value": {
+            "amount": null,
+            "currency": "USD",
+            "usd_est": null,
+            "disclosed": false,
+            "qualifier": null
+          },
+          "ipo": null,
+          "summary_zh": "骑形网络拟受让亚玛顿 20% 股份成为控股股东，市场关注 Hitcard 曲线借壳上市路径。",
+          "highlights_zh": [
+            "借壳/控制权变更；",
+            "交易结构复杂，需关注监管与后续资产注入。"
+          ],
+          "people_signal": {},
+          "media": {},
+          "provenance": [
+            {
+              "name": "虎嗅",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FZkstSmN2VHVNb1ExNXdXSDJzWnpqSTlzSTBHbk9BTno2T3oyQzJOZGxKazVqOUpYdUFDX3JTSGZJZTJUbEQ4aVpXWjhoWVlNVVN3aQ?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-09T16:09:19+00:00"
+            }
+          ],
+          "hn": {},
+          "paywalled": false,
+          "startup_focus": true,
+          "duplicate_candidates": [],
+          "image_url": "",
+          "score": 19,
+          "labels": {
+            "subtype": "借壳上市",
+            "subtype_en": "reverse merger",
+            "status": "已宣布",
+            "status_en": "announced",
+            "materiality": "未披露/小额",
+            "materiality_key": "small",
+            "region": "中国",
+            "region_key": "china",
+            "sector": "其他",
+            "sector_key": "Other",
+            "signal_tags": [],
+            "people_signal": "",
+            "heat": [],
+            "country": "中国",
+            "region_display": "中国"
+          },
+          "deal_label_zh": "骑形网络受让亚玛顿 20% 股份，Hitcard 借壳上市路径浮现",
+          "country": "中国"
+        },
+        {
+          "id": "6d088d3360130f",
+          "company": "Nemi",
+          "company_zh": "",
+          "company_desc_zh": "Physical AI/机器人",
+          "title": "Physical-AI maker Nemi to go public via SPAC at $400M valuation",
+          "title_zh": "Physical AI 公司 Nemi 拟通过 SPAC 上市，估值 4 亿美元",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaV81a0lmcjBqU1VrNXU0QldCelRBMDUyMUpPc1lGLTdKWDdSemZjSVVBQnZsTlNHS2ZUOXo2c3hKamhCeFg3dUdaX1gyXzhBazRPdUREYjJ3d2pzanI5VUV3U3F4QlBJd2swTVNIQ21nNjJjX1h4QnVFdi1Mbmw5akVnamE2el9ldDVoM2sweGdjbG1SRWpBUXB0U2c?oc=5",
+          "source": "Dealroom",
+          "sources": [
+            "Dealroom"
+          ],
+          "source_tier": 2,
+          "source_count": 1,
+          "published_at": "2026-11-10",
+          "first_seen": "2026-11-10",
+          "last_seen": "2026-11-10",
+          "language": "en",
+          "section": "other",
+          "subtype": "spac-merger",
+          "status": "announced",
+          "confidence": "medium",
+          "region": "other",
+          "location": "",
+          "sector": "AI/ML",
+          "acquirer": "",
+          "target": "Nemi",
+          "investors": [],
+          "value": {
+            "amount": null,
+            "currency": "USD",
+            "usd_est": null,
+            "disclosed": false,
+            "qualifier": null
+          },
+          "ipo": null,
+          "summary_zh": "Physical AI 公司 Nemi 拟通过与 SPAC 合并上市，估值约 4 亿美元。",
+          "highlights_zh": [
+            "SPAC 路径，估值 4 亿美元；",
+            "Physical AI/机器人方向受资本市场关注。"
+          ],
+          "people_signal": {},
+          "media": {},
+          "provenance": [
+            {
+              "name": "Dealroom",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaV81a0lmcjBqU1VrNXU0QldCelRBMDUyMUpPc1lGLTdKWDdSemZjSVVBQnZsTlNHS2ZUOXo2c3hKamhCeFg3dUdaX1gyXzhBazRPdUREYjJ3d2pzanI5VUV3U3F4QlBJd2swTVNIQ21nNjJjX1h4QnVFdi1Mbmw5akVnamE2el9ldDVoM2sweGdjbG1SRWpBUXB0U2c?oc=5",
+              "tier": 2,
+              "published_at": "2026-11-10T03:58:11+00:00"
+            }
+          ],
+          "hn": {},
+          "paywalled": false,
+          "startup_focus": true,
+          "duplicate_candidates": [],
+          "image_url": "",
+          "score": 12,
+          "labels": {
+            "subtype": "SPAC 合并",
+            "subtype_en": "SPAC merger",
+            "status": "已宣布",
+            "status_en": "announced",
+            "materiality": "未披露/小额",
+            "materiality_key": "small",
+            "region": "其他",
+            "region_key": "other",
+            "sector": "AI/ML",
+            "sector_key": "AI/ML",
+            "signal_tags": [
+              "AI 能力补强"
+            ],
+            "people_signal": "",
+            "heat": [],
+            "country": "其他",
+            "region_display": "其他"
+          },
+          "deal_label_zh": "Physical AI 公司 Nemi 拟通过 SPAC 上市，估值 4 亿美元",
+          "country": "其他"
+        }
+      ],
+      "ledger": [],
+      "thesis_zh": "SPAC/借壳仍活跃，游戏与光伏进入出清期。"
+    }
+  ],
+  "sources": [
+    {
+      "name": "36kr"
+    },
+    {
+      "name": "36kr.com"
+    },
+    {
+      "name": "36氪"
+    },
+    {
+      "name": "Barron's"
+    },
+    {
+      "name": "Becker's Hospital Review"
+    },
+    {
+      "name": "BigGo Finance"
+    },
+    {
+      "name": "BioSpace"
+    },
+    {
+      "name": "Bloomberg.com"
+    },
+    {
+      "name": "CTech"
+    },
+    {
+      "name": "Chosunbiz"
+    },
+    {
+      "name": "Crunchbase News"
+    },
+    {
+      "name": "Dealroom"
+    },
+    {
+      "name": "EU-Startups"
+    },
+    {
+      "name": "Field Level Media"
+    },
+    {
+      "name": "Fierce Biotech"
+    },
+    {
+      "name": "Finimize"
+    },
+    {
+      "name": "Global Competition Review"
+    },
+    {
+      "name": "GlobeNewswire"
+    },
+    {
+      "name": "JournalArta"
+    },
+    {
+      "name": "Legal Desire"
+    },
+    {
+      "name": "MobiHealthNews"
+    },
+    {
+      "name": "Moomoo"
+    },
+    {
+      "name": "Qazinform"
+    },
+    {
+      "name": "Refresh Miami"
+    },
+    {
+      "name": "Respiratory Therapy"
+    },
+    {
+      "name": "Reuters"
+    },
+    {
+      "name": "SCMP Business"
+    },
+    {
+      "name": "SDxCentral"
+    },
+    {
+      "name": "Sohu"
+    },
+    {
+      "name": "South China Morning Post"
+    },
+    {
+      "name": "THE ELEC, Korea Electronics Industry Media"
+    },
+    {
+      "name": "Tech in Asia"
+    },
+    {
+      "name": "Tech.eu"
+    },
+    {
+      "name": "TechCrunch M&A"
+    },
+    {
+      "name": "TechNode"
+    },
+    {
+      "name": "The Business Journals"
+    },
+    {
+      "name": "The Information"
+    },
+    {
+      "name": "The New York Times"
+    },
+    {
+      "name": "The Richmonder"
+    },
+    {
+      "name": "ThePaper.cn"
+    },
+    {
+      "name": "WTVR.com"
+    },
+    {
+      "name": "Yahoo Finance"
+    },
+    {
+      "name": "Yahoo Sports"
+    },
+    {
+      "name": "ad-hoc-news.de"
+    },
+    {
+      "name": "eu.36kr.com"
+    },
+    {
+      "name": "https://www.mrjjxw.com/"
+    },
+    {
+      "name": "upi"
+    },
+    {
+      "name": "www.marketscreener.com"
+    },
+    {
+      "name": "东方财富"
+    },
+    {
+      "name": "中华网"
+    },
+    {
+      "name": "中华网财经"
+    },
+    {
+      "name": "中金在线"
+    },
+    {
+      "name": "凤凰网"
+    },
+    {
+      "name": "凤凰网汽车"
+    },
+    {
+      "name": "国际金融报"
+    },
+    {
+      "name": "富途牛牛"
+    },
+    {
+      "name": "手机新浪网"
+    },
+    {
+      "name": "搜狐网"
+    },
+    {
+      "name": "新京报"
+    },
+    {
+      "name": "新华网"
+    },
+    {
+      "name": "新浪网"
+    },
+    {
+      "name": "新湖南"
+    },
+    {
+      "name": "汽车之家"
+    },
+    {
+      "name": "生物通"
+    },
+    {
+      "name": "电子工程专辑EE Times China"
+    },
+    {
+      "name": "第一财经"
+    },
+    {
+      "name": "虎嗅"
+    },
+    {
+      "name": "虎嗅网"
+    },
+    {
+      "name": "观点网"
+    },
+    {
+      "name": "证券之星"
+    },
+    {
+      "name": "金融界"
+    }
+  ],
+  "source_health": [
+    {
+      "name": "36Kr",
+      "type": "google_news",
+      "status": "ok",
+      "items": 100,
+      "errors": []
+    },
+    {
+      "name": "Axios",
+      "type": "rss",
+      "status": "ok",
+      "items": 100,
+      "errors": []
+    },
+    {
+      "name": "Axios Pro Rata",
+      "type": "google_news",
+      "status": "ok",
+      "items": 1,
+      "errors": []
+    },
+    {
+      "name": "CB Insights",
+      "type": "rss",
+      "status": "ok",
+      "items": 25,
+      "errors": []
+    },
+    {
+      "name": "CNBC M&A",
+      "type": "rss",
+      "status": "ok",
+      "items": 30,
+      "errors": []
+    },
+    {
+      "name": "Caixin",
+      "type": "google_news",
+      "status": "ok",
+      "items": 10,
+      "errors": []
+    },
+    {
+      "name": "Crunchbase News",
+      "type": "rss",
+      "status": "ok",
+      "items": 10,
+      "errors": []
+    },
+    {
+      "name": "Crunchbase News (search)",
+      "type": "google_news",
+      "status": "ok",
+      "items": 5,
+      "errors": []
+    },
+    {
+      "name": "Dealroom",
+      "type": "google_news",
+      "status": "ok",
+      "items": 100,
+      "errors": []
+    },
+    {
+      "name": "Fortune",
+      "type": "rss",
+      "status": "ok",
+      "items": 10,
+      "errors": []
+    },
+    {
+      "name": "Fortune Term Sheet",
+      "type": "google_news",
+      "status": "ok",
+      "items": 8,
+      "errors": []
+    },
+    {
+      "name": "Google Bay Area",
+      "type": "google_news",
+      "status": "ok",
+      "items": 24,
+      "errors": []
+    },
+    {
+      "name": "Google China",
+      "type": "google_news",
+      "status": "ok",
+      "items": 52,
+      "errors": []
+    },
+    {
+      "name": "Google IPO",
+      "type": "google_news",
+      "status": "ok",
+      "items": 100,
+      "errors": []
+    },
+    {
+      "name": "Google M&A",
+      "type": "google_news",
+      "status": "ok",
+      "items": 100,
+      "errors": []
+    },
+    {
+      "name": "Google Other exits",
+      "type": "google_news",
+      "status": "ok",
+      "items": 33,
+      "errors": []
+    },
+    {
+      "name": "Google startups",
+      "type": "google_news",
+      "status": "ok",
+      "items": 16,
+      "errors": []
+    },
+    {
+      "name": "Google 中文IPO",
+      "type": "google_news",
+      "status": "ok",
+      "items": 100,
+      "errors": []
+    },
+    {
+      "name": "Google 中文其他退出",
+      "type": "google_news",
+      "status": "ok",
+      "items": 58,
+      "errors": []
+    },
+    {
+      "name": "Google 中文并购",
+      "type": "google_news",
+      "status": "ok",
+      "items": 84,
+      "errors": []
+    },
+    {
+      "name": "Huxiu",
+      "type": "google_news",
+      "status": "ok",
+      "items": 100,
+      "errors": []
+    },
+    {
+      "name": "IT Juzi",
+      "type": "google_news",
+      "status": "ok",
+      "items": 0,
+      "errors": []
+    },
+    {
+      "name": "Memos",
+      "type": "rss",
+      "status": "ok",
+      "items": 4,
+      "errors": []
+    },
+    {
+      "name": "Nasdaq IPOs",
+      "type": "rss",
+      "status": "ok",
+      "items": 15,
+      "errors": []
+    },
+    {
+      "name": "Newcomer",
+      "type": "rss",
+      "status": "ok",
+      "items": 20,
+      "errors": []
+    },
+    {
+      "name": "Pandaily",
+      "type": "rss",
+      "status": "ok",
+      "items": 20,
+      "errors": []
+    },
+    {
+      "name": "PitchBook",
+      "type": "google_news",
+      "status": "ok",
+      "items": 15,
+      "errors": []
+    },
+    {
+      "name": "SCMP Business",
+      "type": "rss",
+      "status": "ok",
+      "items": 50,
+      "errors": []
+    },
+    {
+      "name": "Sifted",
+      "type": "rss",
+      "status": "ok",
+      "items": 24,
+      "errors": []
+    },
+    {
+      "name": "StrictlyVC",
+      "type": "rss",
+      "status": "ok",
+      "items": 10,
+      "errors": []
+    },
+    {
+      "name": "StrictlyVC (search)",
+      "type": "google_news",
+      "status": "ok",
+      "items": 1,
+      "errors": []
+    },
+    {
+      "name": "Tech in Asia",
+      "type": "rss",
+      "status": "ok",
+      "items": 36,
+      "errors": []
+    },
+    {
+      "name": "Tech.eu",
+      "type": "rss",
+      "status": "ok",
+      "items": 20,
+      "errors": []
+    },
+    {
+      "name": "TechCrunch",
+      "type": "rss",
+      "status": "ok",
+      "items": 20,
+      "errors": []
+    },
+    {
+      "name": "TechCrunch M&A",
+      "type": "rss",
+      "status": "ok",
+      "items": 20,
+      "errors": []
+    },
+    {
+      "name": "TechCrunch Venture",
+      "type": "rss",
+      "status": "ok",
+      "items": 20,
+      "errors": []
+    },
+    {
+      "name": "TechNode",
+      "type": "rss",
+      "status": "ok",
+      "items": 2000,
+      "errors": []
+    },
+    {
+      "name": "The Information",
+      "type": "rss",
+      "status": "ok",
+      "items": 20,
+      "errors": []
+    },
+    {
+      "name": "The Information (search)",
+      "type": "google_news",
+      "status": "ok",
+      "items": 62,
+      "errors": []
+    },
+    {
+      "name": "WSJ Tech",
+      "type": "rss",
+      "status": "ok",
+      "items": 20,
+      "errors": []
+    },
+    {
+      "name": "Yicai",
+      "type": "google_news",
+      "status": "ok",
+      "items": 100,
+      "errors": []
+    },
+    {
+      "name": "e27",
+      "type": "rss",
+      "status": "ok",
+      "items": 50,
+      "errors": []
+    }
+  ],
+  "methodology_zh": "数据来自公开新闻、公司公告、交易所与监管文件；仅统计已披露金额，未披露交易不计入金额汇总。历史区间覆盖为公开来源的最佳努力，不代表穷尽所有交易。",
+  "disclaimer_zh": "仅供信息参考，不构成投资建议。",
+  "share_images": [],
+  "hr_report": {
+    "headline_zh": "AI 并购与 IPO 正在争夺同一批人才",
+    "pulse": {
+      "hiring": 1,
+      "layoff": 1,
+      "retention": 1,
+      "leadership": 0,
+      "equity": 0
+    },
+    "judgment_zh": [
+      "AI 并购与 IPO 正在争夺同一批人才。",
+      "中型并购的 HR 重点是汇报线与关键人才保留。",
+      "关停/清算释放人才，但遣散合规与雇主品牌风险更高。"
+    ],
+    "signals": [
+      {
+        "company": "Oura",
+        "signal": "retention",
+        "fact_zh": "Oura 以 6.25 亿美元收购 Counsel Health。",
+        "inference_zh": "硬件公司进入临床服务，可能缺少临床运营与合规人才。",
+        "org_thinking_zh": "保持独立子品牌还是吸收？",
+        "action_zh": "锁定关键岗位并设计 12–24 个月保留包。",
+        "validation_zh": "临床团队规模与 payer contracts。",
+        "confidence": "medium",
+        "source_url": "https://example.com/oura"
+      },
+      {
+        "company": "Anthropic",
+        "signal": "hiring",
+        "fact_zh": "Anthropic 拟以 88.5 亿美元推进 IPO。",
+        "inference_zh": "IPO 前招聘与股权激励需求上升。",
+        "org_thinking_zh": "CHRO/CFO 协作与 total rewards 重构。",
+        "action_zh": "做股权 refresh 与锁定期沟通。",
+        "validation_zh": "股权池与关键岗位空缺。",
+        "confidence": "medium",
+        "source_url": "https://example.com/anthropic"
+      },
+      {
+        "company": "万代南梦宫",
+        "signal": "layoff",
+        "fact_zh": "万代南梦宫清算加拿大游戏工作室。",
+        "inference_zh": "游戏美术/工程人才释放。",
+        "org_thinking_zh": "再就业与知识转移。",
+        "action_zh": "遣散合规审查与 outplacement。",
+        "validation_zh": "受影响人数与当地劳动法。",
+        "confidence": "medium",
+        "source_url": "https://example.com/bandai"
+      }
+    ],
+    "org_themes_zh": [
+      "并购整合：从交易协同到人才协同。",
+      "IPO 前 HR：把股权故事翻译成保留方案。",
+      "困境退出：合规与雇主品牌优先。"
+    ],
+    "action_plan": [
+      {
+        "horizon": "0–30 天",
+        "action": "建立关键人才名单",
+        "metric": "关键岗位覆盖率"
+      },
+      {
+        "horizon": "30–90 天",
+        "action": "完成薪酬对标",
+        "metric": "关键岗位空缺率"
+      },
+      {
+        "horizon": "90–180 天",
+        "action": "文化整合与经理能力",
+        "metric": "regretted attrition"
+      }
+    ],
+    "due_diligence_questions": [
+      "组织架构是否清晰？",
+      "关键人风险如何？",
+      "薪酬带宽是否支持招聘？",
+      "过去 12 个月 regretted attrition？",
+      "未来 12 个月招聘计划？"
+    ],
+    "metrics": [
+      "关键岗位空缺率",
+      "regretted attrition",
+      "offer acceptance",
+      "关键人才保留率",
+      "薪酬竞争力"
+    ],
+    "playbook": {
+      "ma_100_day": [
+        {
+          "horizon": "Day 1",
+          "text": "统一沟通口径与关键人才名单。"
+        }
+      ],
+      "ipo_readiness": [
+        "股权激励与锁定期沟通",
+        "公开公司合规"
+      ],
+      "distress": [
+        "遣散合规",
+        "再就业"
+      ],
+      "first_90_days": [
+        "先做 stakeholder map",
+        "用数据说话"
+      ]
+    },
+    "caveat_zh": "分析基于公开信息，需内部数据验证。"
+  }
+}

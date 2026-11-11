@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>{{ css | safe }}</style>
+</head>
+<body>
+<div class="card" style="--accent: {{ card.accent }};">
+  <div class="topline">
+    <div class="kicker">并购与IPO观察 · 本期精选</div>
+    <div class="period">{{ card.period }}</div>
+  </div>
+  <div class="rule"></div>
+  <h1>{{ card.headline }}</h1>
+  <div class="sub">{{ card.sub }}</div>
+  {% if card.why %}<div class="why">{{ card.why }}</div>{% endif %}
+
+  <div class="kpis">
+    {% for kpi in card.kpis %}
+    <div class="kpi"><div class="num">{{ kpi.value }}</div><div class="label">{{ kpi.label }}</div></div>
+    {% endfor %}
+  </div>
+
+  <div class="section-label"><strong>本期精选交易</strong><span>按披露金额排序 · 仅已确认/已宣布</span></div>
+  <div class="deals">
+    {% for deal in card.deals %}
+    <div class="deal">
+      <div class="rank">{{ loop.index }}</div>
+      <div class="logo" style="background:{{ deal.logo_color }}">
+        {% if deal.logo_uri %}<img src="{{ deal.logo_uri }}" alt="">{% else %}{{ deal.logo_fallback }}{% endif %}
+      </div>
+      <div>
+        <div class="company">{{ deal.company }}</div>
+        <div class="meta">{{ deal.meta }}</div>
+      </div>
+      <div class="value"><strong>{{ deal.value }}</strong><span>{{ deal.region }}</span></div>
+    </div>
+    {% endfor %}
+  </div>
+
+  {% if card.judgments %}
+  <div class="judgments">
+    {% for judgment in card.judgments %}
+    <div class="judgment"><span class="dot"></span><span>{{ judgment }}</span></div>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  {% if card.structure %}
+  <div class="structure">
+    {% for item in card.structure %}
+    <div><span>{{ item.label }}</span><strong>{{ item.value }}</strong></div>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  {% if card.sectors %}
+  <div class="sectors">
+    <span class="sectors-label">热门行业</span>
+    {% for sector in card.sectors %}<span class="sector-chip">{{ sector }}</span>{% endfor %}
+  </div>
+  {% endif %}
+
+  {% if card.watch %}
+  <div class="watch">
+    <div class="watch-title">本期关注</div>
+    {% for item in card.watch %}
+    <div class="watch-item">{{ item }}</div>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  <div class="footer">
+    <div class="left">{{ card.footer_left }}</div>
+    <div class="right">并购与IPO观察 · 本期精选<br>{{ card.generated }}</div>
+  </div>
+</div>
+</body>
+</html>

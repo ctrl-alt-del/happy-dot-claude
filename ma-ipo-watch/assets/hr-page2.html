@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>{{ css | safe }}</style>
+</head>
+<body>
+<div class="page">
+  <div class="topline">
+    <div class="kicker">HRBP / HRD 行动手册 · 2/2</div>
+    <div class="period">{{ card.period }}</div>
+  </div>
+  <div class="rule"></div>
+  <h1>{{ card.headline }}</h1>
+  <div class="sub">给准备进入初创企业 / VC 投后管理的资深 HRBP 与新手 HRD</div>
+
+  <div class="columns">
+    <div class="box">
+      <h2>并购整合 100 天</h2>
+      <div class="timeline">
+        {% for step in card.ma_100_day %}<div class="step"><span>{{ step.horizon }}</span><div>{{ step.text }}</div></div>{% endfor %}
+      </div>
+    </div>
+    <div class="box">
+      <h2>IPO 前 HR 的 6 件事</h2>
+      <ol>{% for x in card.ipo_readiness %}<li>{{ x }}</li>{% endfor %}</ol>
+    </div>
+    <div class="box">
+      <h2>困境退出的人才处置</h2>
+      <ul>{% for x in card.distress %}<li>{{ x }}</li>{% endfor %}</ul>
+    </div>
+    <div class="box">
+      <h2>VC 投后 talent due diligence</h2>
+      <ol>{% for x in card.due_diligence %}<li>{{ x }}</li>{% endfor %}</ol>
+    </div>
+  </div>
+
+  <div class="box" style="margin-top:12px">
+    <h2>新手 HRD 进入初创 / VC 投后的 5 个建议</h2>
+    <ol>{% for x in card.first_90_days %}<li>{{ x }}</li>{% endfor %}</ol>
+    <div class="metrics">
+      <span style="font-size:12px;color:var(--muted);margin-right:4px">建议跟踪</span>
+      {% for m in card.metrics %}<span class="metric">{{ m }}</span>{% endfor %}
+    </div>
+  </div>
+
+  <div class="columns" style="margin-top:12px">
+    <div class="box">
+      <h2>关键岗位保留分层</h2>
+      <div class="tiers">
+        {% for t in card.retention_tiers %}<div class="tier"><b>{{ t.tier }}</b>{{ t.text }}</div>{% endfor %}
+      </div>
+    </div>
+    <div class="box">
+      <h2>HR 数据 due diligence 清单</h2>
+      <ul>{% for x in card.data_checklist %}<li>{{ x }}</li>{% endfor %}</ul>
+    </div>
+  </div>
+
+  <div class="box" style="margin-top:12px">
+    <h2>HR 在投后的 3 种角色</h2>
+    <div class="roles">
+      {% for r in card.roles %}<div class="role"><b>{{ r.name }}</b><span>{{ r.text }}</span></div>{% endfor %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="left">{{ card.footer_left }}</div>
+    <div class="right">并购与IPO观察 · HR 版<br>{{ card.generated }}</div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,112 @@
+{
+  "skill_name": "ma-ipo-watch",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "给我做一份本周全球并购、IPO 与退出简报，面向中文 VC 和创始人，默认周报。",
+      "expected_output": "An HTML brief in ~/Desktop/ma-ipo-watch/ for the current Mon–Sun week, with KPI strip, executive summary, top deals, 本期数据, 市场观察, M&A/IPO/Other sections, label chips, full ledger, 人才与组织动态, 下一步关注, source health, and a share modal with seven PNG cards including a two-page HR report.",
+      "files": [],
+      "expectations": [
+        "HTML file exists in ~/Desktop/ma-ipo-watch/",
+        "Period is the Mon–Sun week containing the anchor date",
+        "Three sections exist: 并购, IPO, 其他退出",
+        "本期数据 includes core stats, size buckets, and disclosed-only totals",
+        "市场观察 includes 3–5 evidence-backed signal cards",
+        "Every main card has valid labels; max 5 fact chips and max 2 analysis tags",
+        "Every item has a source URL",
+        "Share modal includes summary, M&A, IPO, Other, and 朋友圈一页版",
+        "Source health and methodology are reported",
+        "Leaderboard rows include a transaction subtitle (e.g. 平头哥 T-Head 港股 IPO), not just the parent company",
+        "Leaderboard is sorted by disclosed value descending; undisclosed deals appear in a separate list",
+        "Section analysis is rendered as a prominent 本期判断 block with labeled bullets",
+        "Anthropic is labeled 美国 · 湾区, not 其他",
+        "HR report pages 1 and 2 exist as 1080×1350 PNGs",
+        "HR section shows fact / inference / org thinking / action / validation for each signal"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "做一份 2026 年第二季度的退出简报，重点关注湾区和中国，附分享图。",
+      "expected_output": "A Q2 2026 brief covering 2026-04-01 to 2026-06-30, with Bay Area/China tags, cross-border flags, Chinese summaries, and seven 1080×1350 share images including a two-page HR report.",
+      "files": [],
+      "expectations": [
+        "Period start is 2026-04-01 and end is 2026-06-30",
+        "No item is outside the Q2 2026 date range",
+        "Region labels include 湾区, 中国, and 跨境",
+        "Seven PNG files exist: summary, M&A, IPO, Other, onepager, HR page 1, HR page 2",
+        "Onepager PNG is 1080×1350",
+        "Onepager caption text file exists",
+        "Anthropic region is 美国 · 湾区",
+        "Undisclosed deals are separated from the disclosed-value ranking"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "从已保存的数据重新生成 HTML，不要重新抓取。",
+      "expected_output": "The HTML is regenerated from the existing processed JSON without network fetches; counts and content match the saved data.",
+      "files": [
+        "evals/files/sample-processed.json"
+      ],
+      "expectations": [
+        "No network fetch is performed",
+        "HTML is generated from sample-processed.json",
+        "Item counts match the processed JSON",
+        "Sections and labels render correctly",
+        "No broken image src attributes"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "把这周的退出简报做一张适合发朋友圈的一页纸，并给我一段可直接复制的文案。",
+      "expected_output": "A 1080×1350 onepager PNG with one headline, four KPIs, up to five confirmed deals, two insights, a '本期关注' block, and a separate caption text file with hashtags.",
+      "files": [
+        "evals/files/sample-processed.json"
+      ],
+      "expectations": [
+        "Onepager PNG exists and is 1080×1350",
+        "Onepager has 1 headline and 4 KPIs",
+        "Onepager shows no more than 5 deals",
+        "Onepager includes 2 insights and a 本期关注 block",
+        "Onepager contains no rumored deals",
+        "Caption file exists and includes hashtags",
+        "Onepager includes a one-line why_zh and 3 judgments",
+        "Onepager deal rows include transaction subtitles",
+        "Onepager includes a transaction structure strip and sector chips"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "只保留已确认、披露金额超过 1 亿美元的交易，并生成分享卡片。",
+      "expected_output": "A filtered brief with confirmed/announced deals only, material deals first, a full ledger, and share cards; no SEO listicles, crypto liquidation noise, or non-tech utility/hotel deals.",
+      "files": [
+        "evals/files/sample-raw.json"
+      ],
+      "expectations": [
+        "Rumored deals are excluded",
+        "No SEO listicles or 'user acquisition' items",
+        "No crypto liquidation noise",
+        "No utility/hotel/real-estate deals in the tech scope",
+        "Disclosed values are labeled and not invented",
+        "Labels pass the controlled taxonomy validator"
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "给我一份面向资深 HRBP 和新任 HRD 的 HR 报告，重点分析并购、IPO 和关停对组织与人才的影响，并给出可执行的 HR 行动建议。",
+      "expected_output": "A two-page 1080×1350 HR report plus an HTML HR section: talent pulse, 3 judgments, 3–5 signals with fact/inference/org thinking/action/validation/confidence/source, org themes, 0–30/30–90/90–180 action plan, VC talent due diligence questions, metrics, and a 100-day/IPO/distress playbook.",
+      "files": [
+        "evals/files/sample-processed.json"
+      ],
+      "expectations": [
+        "HR page 1 PNG exists and is 1080×1350",
+        "HR page 2 PNG exists and is 1080×1350",
+        "Each HR signal separates fact, inference, org thinking, action, and validation",
+        "HR report includes 3 judgments and 3 org themes",
+        "HR report includes an action plan with 0–30/30–90/90–180 horizons",
+        "HR report includes VC talent due diligence questions and metrics",
+        "HR report includes M&A 100-day, IPO readiness, and distress playbooks",
+        "No fabricated headcount, layoffs, or compensation figures"
+      ]
+    }
+  ]
+}
