@@ -7,26 +7,32 @@ set -euo pipefail
 # Existing real directories/files are never clobbered. Stale symlinks that point
 # elsewhere are only replaced when --force is given.
 #
-# Usage: ./install.sh [--dry-run] [--force]
+# Usage: ./install.sh [--dry-run] [--force] [--external] [--yes]
 
 DRY_RUN=0
 FORCE=0
+EXTERNAL=0
+ASSUME_YES=0
 
 for arg in "$@"; do
   case "$arg" in
-    --dry-run) DRY_RUN=1 ;;
-    --force)   FORCE=1 ;;
+    --dry-run)  DRY_RUN=1 ;;
+    --force)    FORCE=1 ;;
+    --external) EXTERNAL=1 ;;
+    --yes|-y)   ASSUME_YES=1 ;;
     -h|--help)
-      echo "Usage: ./install.sh [--dry-run] [--force]"
+      echo "Usage: ./install.sh [--dry-run] [--force] [--external] [--yes]"
       echo
       echo "Symlinks each skill (a top-level dir with a SKILL.md) into ~/.claude/skills."
-      echo "  --dry-run  Show what would happen without making changes."
-      echo "  --force    Replace existing symlinks that point elsewhere."
+      echo "  --dry-run   Show what would happen without making changes."
+      echo "  --force     Replace existing symlinks that point elsewhere."
+      echo "  --external  Also install the pinned third-party skills in external-skills.json."
+      echo "  --yes       Do not prompt before installing external skills."
       exit 0
       ;;
     *)
       echo "Unknown argument: $arg" >&2
-      echo "Usage: ./install.sh [--dry-run] [--force]" >&2
+      echo "Usage: ./install.sh [--dry-run] [--force] [--external] [--yes]" >&2
       exit 2
       ;;
   esac
@@ -89,3 +95,16 @@ if [ "$DRY_RUN" -eq 1 ]; then
   summary="$summary (dry-run, no changes made)"
 fi
 echo "$summary"
+
+if [ "$EXTERNAL" -eq 1 ]; then
+  echo
+  echo "Installing pinned external skills from external-skills.json..."
+  external_args=()
+  if [ "$DRY_RUN" -eq 1 ]; then
+    external_args+=(--dry-run)
+  fi
+  if [ "$ASSUME_YES" -eq 1 ]; then
+    external_args+=(--yes)
+  fi
+  "$REPO_DIR/scripts/install-external.sh" "${external_args[@]}"
+fi

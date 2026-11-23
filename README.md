@@ -39,6 +39,7 @@ This symlinks each skill in this repo into `~/.claude/skills/<skill-name>`.
 
 - Preview without making changes: `./install.sh --dry-run`
 - Replace existing (stale) symlinks: `./install.sh --force`
+- Also install the recommended external skills: `./install.sh --external`
 
 Update later with `git pull` — symlinks pick up changes automatically.
 
@@ -48,6 +49,58 @@ Manual alternative for a single skill:
 ln -s "$PWD/markdown-to-sdd-knowledge" ~/.claude/skills/markdown-to-sdd-knowledge
 ```
 
+## Recommended external skills
+
+These are third-party skills that pair well with this repo. They are **not
+vendored** here; the installer uses the official [`skills`](https://github.com/vercel-labs/skills)
+CLI to fetch pinned commits into the user-level skill directory.
+
+| Skill | Why | Version | License |
+|---|---|---|---|
+| [`diagram-design`](https://github.com/cathrynlavery/diagram-design) | 50 editorial diagram types as self-contained HTML/SVG, with draw.io, Mermaid, Excalidraw and PlantUML import plus SVG/PNG export. | 2.6.164 | MIT |
+| [`learn-from-materials`](https://github.com/dmoshehun-prog/learn-from-materials) | Turns books, PDFs, slides, documents and web pages into a source-grounded knowledge base, interactive learning HTML and Markdown, in Chinese or English. | 1.1.0 | MIT |
+
+Install both, or only one:
+
+```sh
+# Local skills plus the recommended external skills
+./install.sh --external
+
+# External skills only
+./scripts/install-external.sh
+
+# One external skill, a dry run, or a status check
+./scripts/install-external.sh --skill diagram-design
+./scripts/install-external.sh --dry-run
+./scripts/install-external.sh --check
+
+# Update installed skills, then bump the pins in external-skills.json
+./scripts/install-external.sh --update
+
+# Target another agent (default: claude-code)
+./scripts/install-external.sh --agent opencode
+```
+
+`external-skills.json` records the pinned commit, version, license,
+requirements and rationale for each entry. The installer:
+
+- installs **globally** (`-g`), so it does not create `.agents/` or agent skill
+  directories inside this repo;
+- disables `npx skills` telemetry unless you pass `--telemetry`;
+- checks whether the pinned skills are installed with `--check`;
+- updates installed skills with `--update`, then reminds you to bump the pin.
+
+Requirements and caveats:
+
+- Node.js **22.20+** is required for `npx skills`.
+- `diagram-design` loads Google Fonts by default; use system fonts for offline
+  or privacy-sensitive work. `npx skills` installs the skill only, not the
+  `/diagram-design:*` slash commands.
+- `learn-from-materials` is a heavy Python 3.10+ pipeline for deep study, not a
+  quick summarizer. Its scripts do not send materials to the network.
+- Third-party skills execute local code. Review upstream `SECURITY.md` before
+  running them on sensitive materials.
+
 ## Repository structure
 
 ```
@@ -55,6 +108,9 @@ happy-dot-claude/
 ├── AGENTS.md                  # Skill-authoring convention (read this to add a skill)
 ├── README.md
 ├── install.sh                 # Symlinks each skill into ~/.claude/skills
+├── external-skills.json       # Pinned recommended third-party skills
+├── scripts/
+│   └── install-external.sh    # Opt-in installer for external-skills.json
 └── <skill-name>/
     ├── SKILL.md               # Required: frontmatter (name, description) + instructions
     ├── references/            # Optional: docs loaded on demand

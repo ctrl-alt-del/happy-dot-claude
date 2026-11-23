@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "updated": "2026-11-15",
+  "cli": "skills@1.8.1",
+  "skills": [
+    {
+      "name": "diagram-design",
+      "repo": "cathrynlavery/diagram-design",
+      "ref": "f6db0decea96de66b901331a0f79a8d4b147ebae",
+      "version": "2.6.164",
+      "license": "MIT",
+      "source": "https://github.com/cathrynlavery/diagram-design",
+      "why": "50 editorial diagram types as self-contained HTML/SVG, with draw.io, Mermaid, Excalidraw and PlantUML import plus SVG/PNG export.",
+      "requires": [
+        "Node 22.20+ for npx skills",
+        "Python 3.10+ for import/export scripts",
+        "Playwright + Chromium for PNG export"
+      ],
+      "size_mb": 6.2,
+      "notes": "Loads Google Fonts by default; use system fonts for offline or privacy-sensitive work. The CLI installs the skill only, not the /diagram-design:* commands. Upstream LICENSE and THIRD_PARTY_LICENSES live in the repo root."
+    },
+    {
+      "name": "learn-from-materials",
+      "repo": "dmoshehun-prog/learn-from-materials",
+      "ref": "fe3f9e6be7ae2b0eecb361354fc4b6c35194c542",
+      "version": "1.1.0",
+      "license": "MIT",
+      "source": "https://github.com/dmoshehun-prog/learn-from-materials",
+      "why": "Turns books, PDFs, slides, documents and web pages into a source-grounded knowledge base, interactive learning HTML and Markdown, in Chinese or English.",
+      "requires": [
+        "Python 3.10+",
+        "Optional Node and Playwright for browser verification",
+        "Optional OCR or Calibre for scanned PDFs and MOBI"
+      ],
+      "size_mb": 35,
+      "notes": "A heavy pipeline for deep study, not quick summaries. Its scripts do not send materials to the network."
+    }
+  ]
+}

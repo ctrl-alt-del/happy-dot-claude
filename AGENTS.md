@@ -102,6 +102,22 @@ example):
 4. Run `./install.sh` to symlink it into `~/.claude/skills`.
 5. Add a row to the catalog table in `README.md`.
 
+### External skills
+
+Do **not** vendor third-party skills into this repo. Add a pinned entry to
+`external-skills.json` with `repo`, `ref` (tag or full commit), `version`,
+`license`, requirements, size and a one-line rationale. Update the
+“Recommended external skills” table in `README.md` and verify the command with:
+
+```sh
+./scripts/install-external.sh --dry-run
+```
+
+External skills install globally through the official `skills` CLI, so they do
+not interfere with the local symlinks created by `./install.sh`. Keep
+`./install.sh` local-only by default; use `./install.sh --external` only as an
+explicit opt-in.
+
 ## Pre-commit checklist
 
 - [ ] `SKILL.md` has YAML frontmatter with `name` and `description`.
@@ -111,6 +127,8 @@ example):
 - [ ] All referenced files and links resolve.
 - [ ] `evals/files/` fixtures exist for any eval that lists them.
 - [ ] README catalog table updated.
+- [ ] External skills pinned in `external-skills.json` (never vendored) and
+      listed in the README’s external-skills table.
 - [ ] No `.venv/`, `__pycache__/`, or `node_modules/` directories committed
       (rely on `.gitignore`).
 - [ ] No secrets, credentials, or malware; behavior matches the description
