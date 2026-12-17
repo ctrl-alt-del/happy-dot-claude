@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-15",
+  "updated": "2026-12-17",
   "cli": "skills@1.8.1",
   "skills": [
     {
@@ -34,6 +34,37 @@
       ],
       "size_mb": 35,
       "notes": "A heavy pipeline for deep study, not quick summaries. Its scripts do not send materials to the network."
+    },
+    {
+      "name": "dashi-ppt",
+      "repo": "chuspeeism/dashi-ppt-skill",
+      "ref": "d2b75389ca056a3a8fb5b997b79a098acce0c189",
+      "version": "0.4.14",
+      "license": "AGPL-3.0",
+      "source": "https://github.com/chuspeeism/dashi-ppt-skill",
+      "why": "Generates offline, browser-editable HTML slide decks from 12 preset visual themes, with PPTX/PDF export.",
+      "requires": [
+        "Node.js 20+ and npm (dependencies installed on first render into the skill's project/ directory)",
+        "Chromium headless shell (auto-installed) or system Chrome for HTML/PDF/PPTX export"
+      ],
+      "size_mb": 133,
+      "notes": "Chinese-first. AGPL-3.0 licensed at the repository root. The render script runs npm install inside the skill directory and a local preview server, and checks its own version after each run. Note the repository is AGPL-3.0, so redistribution or derivative works inherit the AGPL terms."
+    },
+    {
+      "name": "ppt-master",
+      "repo": "hugohe3/ppt-master",
+      "ref": "a8b61392b25a3478748f7ea44f9452bf5bd67ee8",
+      "version": "7.1.0",
+      "license": "MIT",
+      "source": "https://github.com/hugohe3/ppt-master",
+      "why": "Routed workflow for generating and editing editable PPTX decks and slides, reconstructing pages, templates and layouts, and adding narration, animation and narrated video.",
+      "requires": [
+        "Python 3.10+",
+        "pip install -r requirements.txt for SVG→PPTX conversion, audio and document import",
+        "Optional: API keys in the skill's .env for cloud image generation and TTS"
+      ],
+      "size_mb": 86,
+      "notes": "Ships ~13k files of templates, icons and sounds. Upstream MIT. PyMuPDF (used only by PDF-to-Markdown input) is AGPL-3.0; uncomment that line only if you need PDF input."
     }
   ]
 }

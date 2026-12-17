@@ -57,8 +57,10 @@ CLI to fetch pinned commits into the user-level skill directory.
 
 | Skill | Why | Version | License |
 |---|---|---|---|
+| [`dashi-ppt`](https://github.com/chuspeeism/dashi-ppt-skill) | Generates offline, browser-editable HTML slide decks from 12 preset visual themes, with PPTX/PDF export (Chinese-first). | 0.4.14 | AGPL-3.0 |
 | [`diagram-design`](https://github.com/cathrynlavery/diagram-design) | 50 editorial diagram types as self-contained HTML/SVG, with draw.io, Mermaid, Excalidraw and PlantUML import plus SVG/PNG export. | 2.6.164 | MIT |
 | [`learn-from-materials`](https://github.com/dmoshehun-prog/learn-from-materials) | Turns books, PDFs, slides, documents and web pages into a source-grounded knowledge base, interactive learning HTML and Markdown, in Chinese or English. | 1.1.0 | MIT |
+| [`ppt-master`](https://github.com/hugohe3/ppt-master) | Routed workflow for generating and editing editable PPTX decks, templates and layouts, plus narration, animation and narrated video. | 7.1.0 | MIT |
 
 Install both, or only one:
 
@@ -93,6 +95,12 @@ requirements and rationale for each entry. The installer:
 Requirements and caveats:
 
 - Node.js **22.20+** is required for `npx skills`.
+- `dashi-ppt` needs Node.js 20+ and npm; its render script runs `npm install`
+  inside the skill directory, starts a local preview server, and auto-installs
+  Chromium headless shell. Its repository is AGPL-3.0 licensed.
+- `ppt-master` is a large (~13k files) Python 3.10+ workflow; install
+  `requirements.txt` only when you need SVG→PPTX conversion, audio or document
+  import. Cloud image generation and TTS use API keys in the skill's `.env`.
 - `diagram-design` loads Google Fonts by default; use system fonts for offline
   or privacy-sensitive work. `npx skills` installs the skill only, not the
   `/diagram-design:*` slash commands.
